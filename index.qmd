@@ -1,0 +1,56 @@
+---
+pagetitle: "Moss & Mist | Event Planning"
+description: "Event planning with an enchanted-forest feel."
+page-layout: full
+---
+
+::: {.hero}
+[Event planning]{.eyebrow}
+
+# Moss & Mist {.unnumbered}
+
+::: {.tagline}
+PLACEHOLDER tagline: a short line about the kind of events you plan.
+:::
+
+[See the gallery](gallery.qmd){.btn} [Plan an event](contact.qmd){.btn .btn-ghost}
+:::
+
+::: {.home-section}
+## Welcome
+
+PLACEHOLDER: two or three sentences introducing Moss & Mist and what makes your events feel different. Replace this text with your own words.
+:::
+
+::: {.pillars}
+::: {.pillar}
+### Planning
+PLACEHOLDER: a sentence about the planning side of what you offer.
+:::
+::: {.pillar}
+### Design
+PLACEHOLDER: a sentence about styling and decor.
+:::
+::: {.pillar}
+### Day-of
+PLACEHOLDER: a sentence about running the event on the day.
+:::
+:::
+
+::: {.home-section}
+## Recent events
+:::
+
+::: {.strip}
+![SAMPLE photo, replace](photos/sample-1.jpg)
+
+![SAMPLE photo, replace](photos/sample-3.jpg)
+
+![SAMPLE photo, replace](photos/sample-5.jpg)
+:::
+
+::: {.home-section}
+## Let's plan something
+
+[Get in touch](contact.qmd){.btn}
+:::

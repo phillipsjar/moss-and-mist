@@ -1,0 +1,44 @@
+# DON'T EDIT THIS FILE. Ask Jack.
+# It controls the menu, the look and the build for the whole site.
+project:
+  type: website
+  # Only .qmd files become pages. README.md and EDITING.md stay out of the site.
+  render: ["**/*.qmd"]
+  pre-render: scripts/prepare_photos.py
+
+website:
+  title: "Moss & Mist"
+  # The address the site lives at. Must match site_url in _variables.yml.
+  # Change this (and add a CNAME file) when the real domain is ready.
+  site-url: "https://tadpology.com/moss-and-mist/"
+  favicon: assets/favicon.svg
+  navbar:
+    background: transparent
+    pinned: true
+    left:
+      - text: "About"
+        href: about.qmd
+      - text: "Gallery"
+        href: gallery.qmd
+      - text: "Pricing Packages"
+        href: pricing.qmd
+      - text: "Reviews"
+        href: reviews.qmd
+      - text: "Contact"
+        href: contact.qmd
+  page-footer:
+    center: "© Moss & Mist Events"
+
+format:
+  html:
+    theme: theme-forest.scss
+    css: assets/site.css
+    toc: false
+    lightbox:
+      match: auto
+      loop: true
+    filters:
+      - filters/site.lua
+    include-in-header:
+      text: |
+        <meta name="theme-color" content="#14231c">

@@ -1,0 +1,20 @@
+# Moss & Mist site (technical notes for Jack and future agents)
+
+Quarto website, hosted on GitHub Pages, built by GitHub Actions on every push to `main`. Editors use Pages CMS (`.pages.yml`) in a browser. See `EDITING.md` for the plain-language guide Emily uses.
+
+## How it is put together
+- `_quarto.yml`: site config. `site-url` must equal `site_url` in `_variables.yml` (`scripts/check.py` enforces this).
+- `theme-forest.scss` (default) and `theme-sage.scss`: colour variables only. All layout is in `_rules.scss`. Preview the sage look with `quarto render --profile sage`.
+- `filters/site.lua`: builds package cards, review cards and event photo grids from the `kind:` and list fields in each page's front matter. Event pages get `kind: event` from `events/_metadata.yml`.
+- `scripts/prepare_photos.py`: runs before render. Only when `CI=true` (GitHub) it shrinks `photos/*` to 1800 px and strips GPS/camera data. Locally it does nothing, so originals are safe.
+- `scripts/check.py`: preflight run in Actions. Plain-language failures.
+- Contact form: FormSubmit.co posts to the email in `_variables.yml`. The first real submission triggers an activation email to that address. No copy goes to the sender (decided: email only for now).
+- Fonts are self-hosted (OFL) in `assets/fonts/`.
+
+## Placeholders to replace before launch
+- `contact_email` in `_variables.yml` is Emily's Gmail for now; swap for a domain address once the domain exists.
+- Everything marked PLACEHOLDER or SAMPLE (pages, sample events, sample photos `photos/sample-*.jpg`).
+- `site-url` / `site_url` when the real domain arrives; add a `CNAME` file and list it under `project.resources`.
+
+## Hosting
+Project repo, so it appears at `https://tadpology.com/<repo>/` while tadpology.com is the custom domain on the user site. Keep links relative; no root-absolute `/assets/...`.

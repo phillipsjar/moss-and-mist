@@ -1,0 +1,89 @@
+# DON'T EDIT. Ask Jack. Sets up the forms Emily sees in Pages CMS (pagescms.org).
+# NOT YET TESTED against the live Pages CMS app: test every form before handover.
+media:
+  input: photos
+  output: /photos
+  extensions: [jpg, jpeg, png, webp]
+  rename: safe
+
+content:
+  - name: events
+    label: Events (gallery)
+    type: collection
+    path: events
+    format: yaml-frontmatter
+    exclude: ["_metadata.yml"]
+    filename: "{year}-{month}-{primary}.qmd"
+    view:
+      fields: [title, date]
+      primary: title
+      sort: [date]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Event name, type: string, required: true }
+      - { name: date, label: Event date, type: date, required: true }
+      - { name: description, label: Short description (shows on the gallery page), type: text }
+      - { name: image, label: Cover photo, type: image }
+      - { name: photos, label: Photos, type: image, options: { multiple: true, unique: true } }
+      - { name: body, label: Story (optional), type: rich-text }
+
+  - name: about
+    label: About page
+    type: file
+    path: about.qmd
+    format: yaml-frontmatter
+    fields:
+      - { name: title, type: string }
+      - { name: body, label: Text, type: rich-text }
+
+  - name: pricing
+    label: Pricing packages
+    type: file
+    path: pricing.qmd
+    format: yaml-frontmatter
+    fields:
+      - { name: title, type: string }
+      - name: packages
+        label: Packages
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Package name, type: string }
+          - { name: price, label: Price, type: string }
+          - { name: summary, label: Short description, type: text }
+          - { name: includes, label: What is included (one per line item), type: string, list: true }
+          - { name: note, label: Small note (optional), type: text }
+      - { name: body, label: Intro text, type: rich-text }
+
+  - name: reviews
+    label: Reviews
+    type: file
+    path: reviews.qmd
+    format: yaml-frontmatter
+    fields:
+      - { name: title, type: string }
+      - name: reviews
+        label: Reviews
+        type: object
+        list: true
+        fields:
+          - { name: quote, label: What they said, type: text }
+          - { name: name, label: Client name, type: string }
+          - { name: event, label: Type of event, type: string }
+      - { name: body, label: Intro text, type: rich-text }
+
+  - name: home
+    label: Home page
+    type: file
+    path: index.qmd
+    format: yaml-frontmatter
+    fields:
+      - { name: body, label: Text, type: rich-text }
+
+  - name: contact
+    label: Contact page
+    type: file
+    path: contact.qmd
+    format: yaml-frontmatter
+    fields:
+      - { name: body, label: Text, type: rich-text }

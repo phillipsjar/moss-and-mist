@@ -1,0 +1,27 @@
+---
+title: "Pricing Packages"
+kind: packages
+packages:
+  - name: "SAMPLE Essentials"
+    price: "$000"
+    summary: "PLACEHOLDER: one or two sentences about who this package is for."
+    includes:
+      - "PLACEHOLDER: what is included"
+      - "PLACEHOLDER: what is included"
+    note: "PLACEHOLDER: a short note, such as how deposits work."
+  - name: "SAMPLE Signature"
+    price: "$000"
+    summary: "PLACEHOLDER: one or two sentences about who this package is for."
+    includes:
+      - "PLACEHOLDER: what is included"
+      - "PLACEHOLDER: what is included"
+      - "PLACEHOLDER: what is included"
+  - name: "SAMPLE Full Experience"
+    price: "$000"
+    summary: "PLACEHOLDER: one or two sentences about who this package is for."
+    includes:
+      - "PLACEHOLDER: what is included"
+      - "PLACEHOLDER: what is included"
+---
+
+PLACEHOLDER: a sentence or two about how pricing works and that every event is a little different. The cards below come from the Packages boxes at the top of the page.

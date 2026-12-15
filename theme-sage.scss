@@ -1,0 +1,19 @@
+/*-- scss:defaults --*/
+// Light misty sage with deep green text. Only the colours live here.
+$mm-bg: #dfe7d3;
+$mm-surface: rgba(247, 245, 233, 0.82);
+$mm-text: #1f3a2b;
+$mm-muted: #4f6656;
+$mm-accent: #3f6b4f;
+$mm-button: #2f5d46;
+$mm-button-text: #f4f1e3;
+$mm-tree-back: #b3c7a6;
+$mm-tree-front: #7f9d76;
+$mm-glow: rgba(255, 255, 245, 0.55);
+$mm-line: rgba(47, 93, 70, 0.22);
+$body-bg: $mm-bg;
+$body-color: $mm-text;
+$link-color: $mm-accent;
+
+/*-- scss:rules --*/
+@import "rules";

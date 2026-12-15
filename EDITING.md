@@ -1,0 +1,58 @@
+# Editing Moss & Mist (for Emily)
+
+You can do everything below in a web browser. You do not need to install anything, and you do not need Terminal.
+
+**Status: draft.** Jack and Claude still have to walk through each task below with the real editing tool, add screenshots, and fix any step that does not match. Until then, treat this as a plan.
+
+## Before you start
+
+1. You need a free GitHub account (github.com). Jack will add you as a collaborator.
+2. Go to **pagescms.org** and choose **Sign in with GitHub**. Open the Moss & Mist project.
+3. You will see a menu on the left: Events, About page, Pricing packages, Reviews, Home page, Contact page.
+
+## Change the words on a page
+
+1. Open the page in the left menu (for example, **About page**).
+2. Click in the text box and type, like in a word processor.
+3. Click **Save** (top right).
+4. Wait about three minutes. Then refresh the page on the real website.
+
+## Add a new event (photos for the gallery)
+
+1. Click **Events**, then **Add an entry**.
+2. Fill in the event name and date. Add a short description: this shows on the gallery page.
+3. Click **Cover photo** and upload one photo. This is the picture on the event's card.
+4. Click **Photos** and upload the rest of the photos, or choose them from ones already uploaded. You can add more later.
+5. Click **Save**.
+
+Photos can be JPG, PNG or WEBP. iPhone photos may be HEIC, and those will not show: in the Photos app, share or export them as JPG first.
+
+## Swap or add photos to an event you already made
+
+1. Click **Events**, then the event.
+2. Click **Photos** and add or remove photos.
+3. Click **Save**.
+
+## Change prices, packages or reviews
+
+1. Click **Pricing packages** or **Reviews**.
+2. Change the boxes, or use **Add an entry** to add a new package or review.
+3. Click **Save**.
+
+## Undo a mistake
+
+Every save is remembered, so nothing is lost.
+
+1. Go to your project on github.com and click the file you changed.
+2. Click **History**.
+3. Find the version from before the mistake. Click it, then click the **…** menu and choose **View file** and copy the old text back in, or ask Jack to restore it.
+
+## Check that it published
+
+1. On github.com, open the project and click the **Actions** tab.
+2. A green check means it worked. A yellow circle means it is still building. A red X means something needs fixing: the message says which file and what to change. You can also send the message to Jack.
+3. Or just wait about three minutes and refresh the website.
+
+## If something looks wrong
+
+Do not worry. Every earlier version is saved. Send Jack the page name and what you changed.

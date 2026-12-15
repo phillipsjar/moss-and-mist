@@ -1,0 +1,15 @@
+---
+title: "SAMPLE Garden Party"
+date: 2026-06-14
+description: "Sample event so the gallery has something to show. Delete this page when real events are added."
+image: /photos/sample-1.jpg
+photos:
+  - /photos/sample-1.jpg
+  - /photos/sample-2.jpg
+  - /photos/sample-3.jpg
+  - /photos/sample-4.jpg
+  - /photos/sample-5.jpg
+  - /photos/sample-6.jpg
+---
+
+Write a few lines about the event here. The photos below come from the Photos box at the top of the page.

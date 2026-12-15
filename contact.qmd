@@ -1,0 +1,7 @@
+---
+title: "Contact"
+---
+
+Questions or booking inquiries are welcome. You can email directly at [{{< var contact_email >}}](mailto:{{< var contact_email >}}) or send a message with the form below.
+
+{{< include _includes/contact-form.md >}}

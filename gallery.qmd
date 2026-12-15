@@ -1,0 +1,16 @@
+---
+title: "Gallery"
+description: "A look at past events."
+listing:
+  contents: events
+  type: grid
+  sort: "date desc"
+  fields: [image, title, date, description]
+  grid-columns: 3
+  max-description-length: 140
+  image-height: 15rem
+  categories: false
+  sort-ui: false
+  filter-ui: false
+  page-size: 12
+---

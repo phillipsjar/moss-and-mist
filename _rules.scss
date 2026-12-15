@@ -1,0 +1,136 @@
+// DON'T EDIT. Shared layout for both looks. Ask Jack.
+@import "treeline";
+
+
+:root {
+  --mm-bg: #{$mm-bg};
+  --mm-surface: #{$mm-surface};
+  --mm-text: #{$mm-text};
+  --mm-muted: #{$mm-muted};
+  --mm-accent: #{$mm-accent};
+  --mm-button: #{$mm-button};
+  --mm-button-text: #{$mm-button-text};
+  --mm-tree-back: #{$mm-tree-back};
+  --mm-tree-front: #{$mm-tree-front};
+  --mm-glow: #{$mm-glow};
+  --mm-line: #{$mm-line};
+}
+
+html { scroll-behavior: smooth; }
+body { overflow-x: hidden; }
+body {
+  font-family: "Jost", system-ui, sans-serif;
+  color: var(--mm-text);
+  background-color: var(--mm-bg);
+  background-image:
+    radial-gradient(60rem 28rem at 15% -5%, var(--mm-glow), transparent 70%),
+    radial-gradient(50rem 30rem at 90% 10%, var(--mm-glow), transparent 75%),
+    radial-gradient(70rem 24rem at 50% 105%, var(--mm-glow), transparent 70%);
+  background-attachment: fixed;
+}
+h1, h2, h3, h4, .navbar-brand, .package-card .price {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--mm-text);
+}
+h1 { font-size: 2.6rem; } h2 { font-size: 2rem; margin-top: 2.2rem; } h3 { font-size: 1.5rem; }
+a { color: var(--mm-accent); }
+a:hover { color: var(--mm-text); }
+p, li { line-height: 1.7; font-size: 1.06rem; }
+
+// Navbar
+.navbar { background: transparent !important; backdrop-filter: blur(6px); }
+.navbar .navbar-brand, .navbar .nav-link, .navbar .navbar-brand-container a { color: var(--mm-text) !important; }
+.navbar .navbar-title { font-size: 1.6rem; }
+.navbar .nav-link { letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.82rem; font-weight: 500; opacity: 0.9; }
+.navbar .nav-link:hover, .navbar .nav-link.active { opacity: 1; color: var(--mm-accent) !important; }
+.navbar-toggler-icon { filter: invert(0.6); }
+@media (max-width: 991px) { .navbar-collapse { background: var(--mm-surface); padding: 0.5rem 1rem; border-radius: 0.6rem; } }
+
+// Page title and content width
+#title-block-header .title { text-align: center; margin-top: 1.5rem; }
+body #title-block-header .quarto-title-meta { display: none !important; }
+#title-block-header .description { text-align: center; color: var(--mm-muted); }
+#quarto-content { padding-bottom: 3rem; }
+
+// Buttons
+.btn, a.btn {
+  display: inline-block; border-radius: 999px; padding: 0.7rem 1.6rem; margin: 0.25rem 0.4rem 0.25rem 0;
+  background: var(--mm-button); color: var(--mm-button-text) !important; border: 1px solid var(--mm-button);
+  text-decoration: none; letter-spacing: 0.05em; text-transform: uppercase; font-size: 0.85rem; font-weight: 500;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.btn:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+.btn-ghost, a.btn-ghost { background: transparent; color: var(--mm-text) !important; border-color: var(--mm-accent); }
+
+// Home hero
+.hero {
+  position: relative; text-align: center; padding: 6rem 1rem 11rem; width: 100vw; margin-left: calc(50% - 50vw); margin-right: 0;
+  .eyebrow { display: block; letter-spacing: 0.35em; text-transform: uppercase; font-size: 0.8rem; color: var(--mm-accent); margin-bottom: 0.6rem; }
+  h1 { font-size: clamp(3rem, 8vw, 5.4rem); margin: 0 0 0.4rem; border: 0; line-height: 1.02; text-shadow: 0 0 40px var(--mm-glow); }
+  .tagline p { font-family: "Cormorant Garamond", serif; font-style: italic; font-size: clamp(1.3rem, 3vw, 1.8rem); color: var(--mm-muted); max-width: 36rem; margin: 0 auto 1.8rem; line-height: 1.4; }
+}
+.hero::before, .hero::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; pointer-events: none;
+  -webkit-mask-repeat: repeat-x; mask-repeat: repeat-x; -webkit-mask-size: auto 100%; mask-size: auto 100%; -webkit-mask-position: bottom; mask-position: bottom;
+}
+.hero::before { height: 9rem; background: var(--mm-tree-back); -webkit-mask-image: $treeline-back; mask-image: $treeline-back; opacity: 0.85; }
+.hero::after { height: 6rem; background: var(--mm-tree-front); -webkit-mask-image: $treeline-front; mask-image: $treeline-front; }
+
+// Sections on the home page
+.home-section { text-align: center; max-width: 46rem; margin: 3rem auto; }
+.home-section h2 { margin-top: 0; }
+.pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1.2rem; margin: 2rem 0; }
+.pillar { background: var(--mm-surface); border: 1px solid var(--mm-line); border-radius: 1rem; padding: 1.4rem 1.4rem 1rem; text-align: center; }
+.pillar h3 { margin-top: 0; }
+.strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 0.8rem; margin: 2rem 0; }
+.strip img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 0.9rem; border: 1px solid var(--mm-line); }
+.strip figure { margin: 0; }
+
+// Gallery landing (Quarto listing) and event photo grid
+.quarto-grid-item.card { background: var(--mm-surface); border: 1px solid var(--mm-line); border-radius: 1rem; overflow: hidden; color: var(--mm-text); }
+.quarto-grid-item .card-title, .quarto-grid-item .listing-title { font-family: "Cormorant Garamond", serif; font-size: 1.5rem; color: var(--mm-text); }
+.quarto-grid-item .card-img-top { aspect-ratio: 4/3; object-fit: cover; }
+.quarto-grid-item .listing-date, .quarto-grid-item .listing-description { color: var(--mm-muted); }
+.quarto-listing-category { display: none; }
+.gallery-grid { column-count: 3; column-gap: 0.8rem; margin: 2rem 0; }
+.gallery-grid p { margin: 0 0 0.8rem; break-inside: avoid; }
+.gallery-grid img { width: 100%; height: auto; border-radius: 0.8rem; border: 1px solid var(--mm-line); display: block; }
+@media (max-width: 900px) { .gallery-grid { column-count: 2; } }
+@media (max-width: 520px) { .gallery-grid { column-count: 1; } }
+
+// Pricing packages
+.package-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.4rem; margin: 2rem 0; }
+.package-card { background: var(--mm-surface); border: 1px solid var(--mm-line); border-radius: 1.1rem; padding: 1.8rem 1.6rem; display: flex; flex-direction: column; }
+.package-card h3 { margin: 0; font-size: 1.8rem; }
+.package-card .price { font-size: 2.2rem; color: var(--mm-accent); margin: 0.3rem 0 0.8rem; }
+.package-card ul { padding-left: 1.1rem; }
+.package-card .note { color: var(--mm-muted); font-size: 0.9rem; margin-top: auto; }
+
+// Reviews
+.review-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1.4rem; margin: 2rem 0; }
+.review-card { background: var(--mm-surface); border: 1px solid var(--mm-line); border-radius: 1.1rem; padding: 1.6rem; margin: 0; }
+.review-card blockquote { border: 0; padding: 0; margin: 0 0 1rem; font-family: "Cormorant Garamond", serif; font-size: 1.35rem; line-height: 1.5; font-style: italic; }
+.review-card figcaption { color: var(--mm-muted); font-size: 0.95rem; }
+.review-card figcaption strong { color: var(--mm-text); display: block; }
+
+// Contact form
+.contact-form { background: var(--mm-surface); border: 1px solid var(--mm-line); border-radius: 1.1rem; padding: 1.8rem; margin: 1.5rem 0; }
+.contact-form label { display: block; font-size: 0.85rem; letter-spacing: 0.06em; text-transform: uppercase; margin: 1rem 0 0.3rem; color: var(--mm-muted); }
+.contact-form input, .contact-form textarea, .contact-form select {
+  width: 100%; padding: 0.7rem 0.9rem; border-radius: 0.6rem; border: 1px solid var(--mm-line);
+  background: rgba(255,255,255,0.06); color: var(--mm-text); font: inherit;
+}
+.contact-form input:focus, .contact-form textarea:focus, .contact-form select:focus { outline: 2px solid var(--mm-accent); outline-offset: 1px; }
+.contact-form .hp { position: absolute; left: -9999px; }
+.contact-form button { margin-top: 1.4rem; cursor: pointer; }
+
+// Footer
+.nav-footer { border-top: 0 !important; background: var(--mm-tree-front); color: var(--mm-text); position: relative; padding-top: 4rem; }
+.nav-footer .nav-footer-center { color: var(--mm-text); }
+.nav-footer::before {
+  content: ""; position: absolute; left: 0; right: 0; top: -3.2rem; height: 3.3rem; background: var(--mm-tree-front);
+  -webkit-mask-image: $treeline-front; mask-image: $treeline-front; -webkit-mask-repeat: repeat-x; mask-repeat: repeat-x; -webkit-mask-size: auto 100%; mask-size: auto 100%; transform: scaleY(-1) ;
+  transform: none; -webkit-mask-position: bottom; mask-position: bottom;
+}

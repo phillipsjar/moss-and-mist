@@ -1,0 +1,13 @@
+---
+title: "SAMPLE Woodland Wedding"
+date: 2026-09-20
+description: "Another sample event. Delete this page when real events are added."
+image: /photos/sample-4.jpg
+photos:
+  - /photos/sample-4.jpg
+  - /photos/sample-2.jpg
+  - /photos/sample-6.jpg
+  - /photos/sample-1.jpg
+---
+
+Write a few lines about the event here.

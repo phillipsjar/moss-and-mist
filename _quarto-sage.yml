@@ -1,0 +1,7 @@
+# DON'T EDIT. Only used to preview the light "misty sage" look:
+#   quarto render --profile sage
+project:
+  output-dir: _site-sage
+format:
+  html:
+    theme: theme-sage.scss

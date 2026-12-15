@@ -1,0 +1,19 @@
+/*-- scss:defaults --*/
+// Deep forest green with cream text. Only the colours live here.
+$mm-bg: #14231c;
+$mm-surface: rgba(30, 52, 40, 0.78);
+$mm-text: #efe8d6;
+$mm-muted: #c3c9b3;
+$mm-accent: #c9d8a0;
+$mm-button: #c9a95c;
+$mm-button-text: #1b2a21;
+$mm-tree-back: #1b3226;
+$mm-tree-front: #0e1914;
+$mm-glow: rgba(150, 190, 130, 0.16);
+$mm-line: rgba(201, 216, 160, 0.22);
+$body-bg: $mm-bg;
+$body-color: $mm-text;
+$link-color: $mm-accent;
+
+/*-- scss:rules --*/
+@import "rules";

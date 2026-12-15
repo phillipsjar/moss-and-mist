@@ -1,0 +1,16 @@
+---
+title: "Reviews"
+kind: reviews
+reviews:
+  - quote: "SAMPLE review. Replace this with a real client quote, used with their permission."
+    name: "Client name"
+    event: "Event type"
+  - quote: "SAMPLE review. Replace this with a real client quote, used with their permission."
+    name: "Client name"
+    event: "Event type"
+  - quote: "SAMPLE review. Replace this with a real client quote, used with their permission."
+    name: "Client name"
+    event: "Event type"
+---
+
+What clients have said about working with Moss & Mist.
