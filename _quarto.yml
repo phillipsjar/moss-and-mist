@@ -31,7 +31,10 @@ website:
 
 format:
   html:
-    theme: theme-forest.scss
+    # Whichever is listed first is what visitors see first. The navbar has a light/dark switch.
+    theme:
+      dark: theme-forest.scss
+      light: theme-sage.scss
     css: assets/site.css
     toc: false
     lightbox:

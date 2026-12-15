@@ -4,7 +4,7 @@ Quarto website, hosted on GitHub Pages, built by GitHub Actions on every push to
 
 ## How it is put together
 - `_quarto.yml`: site config. `site-url` must equal `site_url` in `_variables.yml` (`scripts/check.py` enforces this).
-- `theme-forest.scss` (default) and `theme-sage.scss`: colour variables only. All layout is in `_rules.scss`. Preview the sage look with `quarto render --profile sage`.
+- `theme-forest.scss` (dark, shown first) and `theme-sage.scss` (light): colour variables only. All layout is in `_rules.scss`. The navbar has a light/dark switch. To make light the default, list `light:` before `dark:` in `_quarto.yml`.
 - `filters/site.lua`: builds package cards, review cards and event photo grids from the `kind:` and list fields in each page's front matter. Event pages get `kind: event` from `events/_metadata.yml`.
 - `scripts/prepare_photos.py`: runs before render. Only when `CI=true` (GitHub) it shrinks `photos/*` to 1800 px and strips GPS/camera data. Locally it does nothing, so originals are safe.
 - `scripts/check.py`: preflight run in Actions. Plain-language failures.
