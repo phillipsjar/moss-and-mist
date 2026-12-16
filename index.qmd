@@ -24,20 +24,20 @@ Here we are inspired by nature and whimsy. From DIY to full-service events, let'
 
 ### Planning
 
-PLACEHOLDER: a sentence about the planning side of what you offer.
-:::
+We're here to help you plan it all from venue and vendors to timelines and tablescapes.  
+:::  
 ::: {.pillar}
 
 ### Design
 
-PLACEHOLDER: a sentence about styling and decor.
-:::
+Let your dreams come to life through decor, colors, and lighting.  
+:::  
 ::: {.pillar}
 
-### Day-of
+### Coordination
 
-PLACEHOLDER: a sentence about running the event on the day.
-:::
+We'll ensure the day of your event runs smoothly and on time so you don't even have to think about it. We'll problem solve as issues arise and handle them with discretion.  
+:::  
 :::
 
 ::: {.home-section}
