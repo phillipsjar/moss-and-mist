@@ -83,7 +83,7 @@ packages:
     note: >-
       This package is highly recommended if opting for partial planning and
       coordination.
-  - name: Starlight
+  - name: Starlight Package
     price: $5,000
     summary: >-
       This is our top-tier all inclusive package that includes full planning as
