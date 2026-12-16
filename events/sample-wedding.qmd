@@ -1,9 +1,12 @@
 ---
 title: Jack & Emily
 date: 2026-05-30
-image: /photos/sample-4.jpg
+description: >-
+  This beautiful wedding took place in the Catskills at a secluded venue in an
+  antique barn. Mossy table runners, wildflowers, lanterns, and fairy lights
+  brought together this enchanted forest wedding.
+image: /photos/reception1-large-1.jpeg
 photos:
-  - /photos/reception1-large.jpeg
   - /photos/reception5-large.jpeg
   - /photos/reception4-large.jpeg
   - /photos/reception3-large.jpeg
