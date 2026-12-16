@@ -1,7 +1,9 @@
 ---
-title: "SAMPLE Garden Party"
-date: 2026-06-14
-description: "Sample event so the gallery has something to show. Delete this page when real events are added."
+title: Ally & Cody
+date: 2026-10-03
+description: >-
+  This Autumn Ithaca Farmer's Market wedding was one of a kind. It was purple,
+  lacy, and full of fun!
 image: /photos/sample-1.jpg
 photos:
   - /photos/sample-1.jpg
@@ -11,5 +13,4 @@ photos:
   - /photos/sample-5.jpg
   - /photos/sample-6.jpg
 ---
-
 Write a few lines about the event here. The photos below come from the Photos box at the top of the page.
