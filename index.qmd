@@ -4,13 +4,12 @@ description: Event planning with an enchanted-forest feel.
 page-layout: full
 ---
 ::: {.hero}
-\[Event planning\]{.eyebrow}
 
 # Moss &amp; Mist {.unnumbered}
 
 ::: {.tagline}  
 Enchanted celebrations, naturally magical  
-:::
+::
 
 [See the gallery](gallery.qmd){.btn} [Plan an event](contact.qmd){.btn .btn-ghost}
 :::
@@ -50,7 +49,6 @@ We'll ensure the day of your event runs smoothly and on time so you don't even h
 :::
 
 ::: {.strip}
-![SAMPLE photo, replace](/photos/sample-1.jpg)
 
 ![SAMPLE photo, replace](/photos/sample-3.jpg)
 
