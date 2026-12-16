@@ -1,10 +1,10 @@
 ---
-pagetitle: "Moss & Mist | Event Planning"
-description: "Event planning with an enchanted-forest feel."
+pagetitle: Moss & Mist | Event Planning
+description: Event planning with an enchanted-forest feel.
 page-layout: full
 ---
 ::: {.hero}
-[Event planning]{.eyebrow}
+\[Event planning\]{.eyebrow}
 
 # Moss &amp; Mist {.unnumbered}
 
@@ -19,7 +19,7 @@ Enchanted celebrations, naturally magical
 
 ## Welcome
 
-Here we are inspired by nature and whimsy. From DIY to full-service events, let's make your vision come to life.  
+We are inspired by nature and whimsy. From DIY to full-service events, let's make your vision come to life.  
 :::
 
 ::: {.pillars}
