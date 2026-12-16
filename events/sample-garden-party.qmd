@@ -13,4 +13,3 @@ photos:
   - /photos/sample-5.jpg
   - /photos/sample-6.jpg
 ---
-Write a few lines about the event here. The photos below come from the Photos box at the top of the page.
