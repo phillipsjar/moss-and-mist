@@ -25,6 +25,10 @@ if not a or not b or a.group(1) != b.group(1):
 if "hello@example.com" in v:
     notes.append("_variables.yml still has the placeholder email (hello@example.com). Replace it before the site goes live.")
 
+# 2b. Contact form key present?
+if not re.search(r'web3forms_key:\s*"[0-9a-f-]{36}"', v):
+    problems.append("_variables.yml: the contact form key (web3forms_key) is missing or looks wrong. Ask Jack.")
+
 # 3. Every page: has a title, and photos named in event pages exist.
 for p in sorted(ROOT.glob("**/*.qmd")):
     rel = p.relative_to(ROOT)

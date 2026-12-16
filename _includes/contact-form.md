@@ -1,10 +1,11 @@
 ```{=html}
-<!-- DON'T EDIT. Ask Jack. Sends inquiries to the business email through FormSubmit.co. -->
-<form class="contact-form" action="https://formsubmit.co/{{< var contact_email >}}" method="POST">
-  <input type="hidden" name="_subject" value="New inquiry from the Moss & Mist website">
-  <input type="hidden" name="_template" value="table">
-  <input type="hidden" name="_next" value="{{< var site_url >}}thanks.html">
-  <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<!-- DON'T EDIT. Ask Jack. Sends inquiries to the business email through Web3Forms.com. The access key is in _variables.yml. -->
+<form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="{{< var web3forms_key >}}">
+  <input type="hidden" name="subject" value="New inquiry from the Moss & Mist website">
+  <input type="hidden" name="from_name" value="Moss & Mist website">
+  <input type="hidden" name="redirect" value="{{< var site_url >}}thanks.html">
+  <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
   <label for="f-name">Your name</label>
   <input id="f-name" name="name" type="text" required autocomplete="name">
   <label for="f-email">Your email</label>
