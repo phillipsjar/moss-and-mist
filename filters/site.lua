@@ -56,10 +56,23 @@ local function event(meta)
   return pandoc.Div(paras, pandoc.Attr("", {"gallery-grid"}))
 end
 
+local function about(meta)
+  if not meta.photo then return nil end
+  local file = str(meta.photo):match("([^/\\]+)$")
+  if not file or file == "" then return nil end
+  local alt = (meta.photo_alt and str(meta.photo_alt) ~= "") and str(meta.photo_alt) or "Photo"
+  local img = pandoc.Image({pandoc.Str(alt)}, "photos/" .. file, "", pandoc.Attr("", {"nolightbox"}, {}))
+  return pandoc.Div({pandoc.Para({img})}, pandoc.Attr("", {"about-photo"}))
+end
+
 function Pandoc(doc)
   local kind = doc.meta.kind and str(doc.meta.kind) or ""
   if kind == "packages" then doc.blocks:insert(packages(doc.meta))
   elseif kind == "reviews" then doc.blocks:insert(reviews(doc.meta))
-  elseif kind == "event" then doc.blocks:insert(event(doc.meta)) end
+  elseif kind == "event" then doc.blocks:insert(event(doc.meta))
+  elseif kind == "about" then
+    local b = about(doc.meta)
+    if b then doc.blocks:insert(1, b) end
+  end
   return doc
 end

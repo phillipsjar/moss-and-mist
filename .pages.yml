@@ -35,6 +35,8 @@ content:
     format: yaml-frontmatter
     fields:
       - { name: title, type: string }
+      - { name: photo, label: Photo (optional), type: image }
+      - { name: photo_alt, label: Describe the photo in a few words (for people who cannot see it), type: string }
       - { name: body, label: Text, type: rich-text }
 
   - name: pricing

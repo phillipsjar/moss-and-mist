@@ -17,6 +17,15 @@ You can do everything below in a web browser. You do not need to install anythin
 3. Click **Save** (top right).
 4. Wait about three minutes. Then refresh the page on the real website.
 
+## Add or change the photo on the About page
+
+1. Click **About page**.
+2. Under **Photo (optional)**, upload a photo. To remove it, clear the box.
+3. Under **Describe the photo**, type a few words, such as "Emily setting up a table outdoors".
+4. Click **Save**.
+
+The photo sits beside your text on a computer, and above it on a phone.
+
 ## Add a new event (photos for the gallery)
 
 1. Click **Events**, then **Add an entry**.
