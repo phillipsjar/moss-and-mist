@@ -1,5 +1,4 @@
 # DON'T EDIT. Settings shared by every event page.
-kind: event
 toc: false
 lightbox:
   match: auto

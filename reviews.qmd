@@ -1,6 +1,5 @@
 ---
 title: "Reviews"
-kind: reviews
 reviews:
   - quote: "SAMPLE review. Replace this with a real client quote, used with their permission."
     name: "Client name"

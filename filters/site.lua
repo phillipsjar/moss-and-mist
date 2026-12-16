@@ -1,6 +1,6 @@
 -- DON'T EDIT. Ask Jack.
 -- Builds the cards and photo grids from the form fields at the top of a page.
--- Which kind of page it is comes from "kind:" in that page's front matter.
+-- Which kind of page it is comes from which fields the page has (packages, reviews, photos, photo).
 
 local function str(x) return pandoc.utils.stringify(x) end
 local function esc(s)
@@ -65,13 +65,15 @@ local function about(meta)
   return pandoc.Div({pandoc.Para({img})}, pandoc.Attr("", {"about-photo"}))
 end
 
+-- The page type is worked out from which form fields the page has, so it
+-- keeps working even if the CMS rewrites the top of a page.
 function Pandoc(doc)
-  local kind = doc.meta.kind and str(doc.meta.kind) or ""
-  if kind == "packages" then doc.blocks:insert(packages(doc.meta))
-  elseif kind == "reviews" then doc.blocks:insert(reviews(doc.meta))
-  elseif kind == "event" then doc.blocks:insert(event(doc.meta))
-  elseif kind == "about" then
-    local b = about(doc.meta)
+  local m = doc.meta
+  if m.packages then doc.blocks:insert(packages(m))
+  elseif m.reviews then doc.blocks:insert(reviews(m))
+  elseif m.photos then doc.blocks:insert(event(m))
+  elseif m.photo then
+    local b = about(m)
     if b then doc.blocks:insert(1, b) end
   end
   return doc
