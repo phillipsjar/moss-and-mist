@@ -1,7 +1,7 @@
 ---
 title: Pricing Packages
 packages:
-  - name: Aspen Package
+  - name: Willow Package
     price: $1,500
     summary: >-
       This is for couples who do not need help planning and have help for either
@@ -83,7 +83,8 @@ packages:
     note: >-
       This package is highly recommended if opting for partial planning and
       coordination.
-  - price: $5,000
+  - name: Starlight
+    price: $5,000
     summary: >-
       This is our top-tier all inclusive package that includes full planning as
       you need it and coordination from start to finish.
