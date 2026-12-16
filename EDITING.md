@@ -25,7 +25,7 @@ You can do everything below in a web browser. You do not need to install anythin
 4. Click **Photos** and upload the rest of the photos, or choose them from ones already uploaded. You can add more later.
 5. Click **Save**.
 
-Photos can be JPG, PNG or WEBP. iPhone photos may be HEIC, and those will not show: in the Photos app, share or export them as JPG first.
+Photos can be JPG, PNG or WEBP, up to 8 MB each. Photos straight from a phone are fine. The website shrinks them automatically, so you do not need to resize them yourself, but please do not upload the biggest camera files. Tip: 15 to 30 of your best photos per event is plenty. iPhone photos may be HEIC, and those will not show: in the Photos app, share or export them as JPG first.
 
 ## Swap or add photos to an event you already made
 

@@ -55,6 +55,11 @@ for f in sorted((ROOT / "photos").glob("*")):
     elif f.stat().st_size > 25 * 1024 * 1024:
         problems.append(f"photos/{f.name}: this photo is over 25 MB. Use a smaller export.")
 
+# 5. Repository size: originals stay in git forever, GitHub wants it under about 1 GB.
+total = sum(f.stat().st_size for f in (ROOT / "photos").glob("*") if f.is_file())
+if total > 700 * 1024 * 1024:
+    notes.append(f"The photos folder is {total // (1024*1024)} MB. GitHub works best under about 1 GB in total, so ask Jack before adding many more large photos.")
+
 for n in notes:
     print("NOTE:   ", n)
 for p in problems:

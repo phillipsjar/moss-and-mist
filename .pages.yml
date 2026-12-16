@@ -5,6 +5,7 @@ media:
   output: /photos
   extensions: [jpg, jpeg, png, webp]
   rename: safe
+  maxsize: 8MB   # Phone photos are fine. Stops huge originals from filling up the repository.
 
 content:
   - name: events
