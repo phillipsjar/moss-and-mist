@@ -63,7 +63,7 @@ packages:
       You pick the hours you’d like me to be there for!
       Additional hours available upon request at $150/hour rate.
       Assistant not included. Can be added for $200.
-  - name: Cloud Forest Package
+  - name: Rainforest Package
     price: $3,300
     summary: >
       This is a partial planning package which includes some help with planning
