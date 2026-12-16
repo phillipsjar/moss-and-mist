@@ -1,27 +1,41 @@
 ---
-title: "Pricing Packages"
-kind: packages
+title: Pricing Packages
 packages:
-  - name: "SAMPLE Essentials"
-    price: "$000"
+  - name: Aspen Package
+    price: $1500
+    summary: >-
+      This is for couples who do not need help planning and have help for either
+      set up or tear down of the event. These couples just need a coordinator
+      for the event itself to ensure things run smoothly.
+    includes:
+      - Free consultation to ensure I am a good fit for your vision!
+      - 2-3 meetings to discuss event decor and timeline
+      - Timeline Build
+      - >-
+        Month of communication with vendors to ensure the timeline works for
+        them and to answer their last minute questions.
+      - Packing List
+      - Rehearsal Walkthrough
+      - Full coordination of the day's event
+      - >-
+        Set up or tear down included but often not both depending on length of
+        the event.
+    note: |-
+      You pick the hours you’d like me to be there for!
+      Additional hours available upon request at $150/hour rate.
+      Assistant not included. Can be added for $200.
+  - name: SAMPLE Signature
+    price: $000
     summary: "PLACEHOLDER: one or two sentences about who this package is for."
     includes:
       - "PLACEHOLDER: what is included"
       - "PLACEHOLDER: what is included"
-    note: "PLACEHOLDER: a short note, such as how deposits work."
-  - name: "SAMPLE Signature"
-    price: "$000"
-    summary: "PLACEHOLDER: one or two sentences about who this package is for."
-    includes:
       - "PLACEHOLDER: what is included"
-      - "PLACEHOLDER: what is included"
-      - "PLACEHOLDER: what is included"
-  - name: "SAMPLE Full Experience"
-    price: "$000"
+  - name: SAMPLE Full Experience
+    price: $000
     summary: "PLACEHOLDER: one or two sentences about who this package is for."
     includes:
       - "PLACEHOLDER: what is included"
       - "PLACEHOLDER: what is included"
 ---
-
 PLACEHOLDER: a sentence or two about how pricing works and that every event is a little different. The cards below come from the Packages boxes at the top of the page.
