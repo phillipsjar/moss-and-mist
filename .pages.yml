@@ -81,6 +81,9 @@ content:
     path: index.qmd
     format: yaml-frontmatter
     fields:
+      - { name: pagetitle, type: string, hidden: true }
+      - { name: description, type: string, hidden: true }
+      - { name: page-layout, type: string, hidden: true }
       - { name: body, label: Text, type: rich-text }
 
   - name: contact
@@ -89,4 +92,5 @@ content:
     path: contact.qmd
     format: yaml-frontmatter
     fields:
+      - { name: title, type: string, hidden: true }
       - { name: body, label: Text, type: rich-text }

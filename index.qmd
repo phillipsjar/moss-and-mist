@@ -1,7 +1,10 @@
 ---
+pagetitle: "Moss & Mist | Event Planning"
+description: "Event planning with an enchanted-forest feel."
+page-layout: full
 ---
 ::: {.hero}
-\[Event planning\]{.eyebrow}
+[Event planning]{.eyebrow}
 
 # Moss &amp; Mist {.unnumbered}
 
