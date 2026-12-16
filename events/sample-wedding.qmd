@@ -17,6 +17,10 @@ photos:
   - /photos/ceremony-large.jpeg
   - /photos/reception1-large-2.jpeg
   - /photos/flatlay-large.jpeg
+  - /photos/postceremony-large.jpeg
+  - /photos/riverdress-large.jpeg
+  - /photos/sweethearttable.jpg
+  - /photos/memorytable-large.jpeg
 ---
 Photo credit: [beckymillerphotography](https://www.beckymillerphotography.com/)
 
