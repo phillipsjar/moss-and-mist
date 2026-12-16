@@ -25,40 +25,9 @@ packages:
       Assistant not included. Can be added for $200.
   - name: Widlflower Package
     price: $2,300
-    summary: >
+    summary: >-
       This package is for couples that don't need help planning and need a
       coordinator on their event from setup to tear down.
-
-
-      Free consultation to ensure I am a good fit for your vision!
-
-      2-3 meetings to discuss event decor and timeline
-
-      Timeline Build
-
-      Month of communication with vendors to ensure the timeline works for them
-      and to answer their last minute questions.
-
-      Packing List
-
-      Rehearsal Walkthrough
-
-      8+ hour or full day coordination packages available
-
-      8 Hours ($1,500): Includes full coordination of the day’s event. Set up or
-      tear down included but often not both depending on length of the event.
-      You pick the hours you’d like me to be there for!
-
-      Only recommended if you have a plan for set up or tear down.
-
-      Additional hours available upon request at $150/hour rate.
-
-      Assistant not included. Can be added for $200.
-
-      Full day ($2,300): This all-inclusive package includes full set up and
-      tear down of decor and full coordination of the day’s event.
-
-      Assistant included
     includes:
       - Free consultation to ensure I am a good fit for your vision!
       - 2-3 meetings to discuss event decor and timeline
