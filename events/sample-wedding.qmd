@@ -21,6 +21,8 @@ photos:
   - /photos/riverdress-large.jpeg
   - /photos/sweethearttable.jpg
   - /photos/memorytable-large.jpeg
+  - /photos/firstlook1-large.jpeg
+  - /photos/willowdance-large-1.jpeg
 ---
 Photo credit: [beckymillerphotography](https://www.beckymillerphotography.com/)
 
