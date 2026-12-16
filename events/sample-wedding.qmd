@@ -5,7 +5,7 @@ description: >-
   This beautiful wedding took place in the Catskills at a secluded venue in an
   antique barn. Mossy table runners, wildflowers, lanterns, and fairy lights
   brought together this enchanted forest wedding.
-image: /photos/reception1-large-1.jpeg
+image: /photos/riverwedding123-large.jpeg
 photos:
   - /photos/reception5-large.jpeg
   - /photos/reception4-large.jpeg
@@ -13,5 +13,11 @@ photos:
   - /photos/reception2-large.jpeg
   - /photos/reception6-large.jpeg
   - /photos/willowcup-large.jpeg
+  - /photos/firstlook-large.jpeg
+  - /photos/ceremony-large.jpeg
+  - /photos/reception1-large-2.jpeg
+  - /photos/flatlay-large.jpeg
 ---
 Photo credit: [beckymillerphotography](https://www.beckymillerphotography.com/)
+
+Venue: [LaValley Estates](https://www.lavalleyestates.com/)
