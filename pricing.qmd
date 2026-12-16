@@ -1,7 +1,7 @@
 ---
 title: Pricing Packages
 packages:
-  - name: Willow Package
+  - name: Aspen Package
     price: $1,500
     summary: >-
       This is for couples who do not need help planning and have help for either
@@ -23,7 +23,7 @@ packages:
       You pick the hours you’d like me to be there for!
       Additional hours available upon request at $150/hour rate.
       Assistant not included. Can be added for $200.
-  - name: Widlflower Package
+  - name: Wildflower Package
     price: $2,300
     summary: >-
       This package is for couples who don't need help planning and need a
