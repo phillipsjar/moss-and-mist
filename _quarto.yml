@@ -10,7 +10,7 @@ website:
   title: "Moss & Mist"
   # The address the site lives at. Must match site_url in _variables.yml.
   # Change this (and add a CNAME file) when the real domain is ready.
-  site-url: "https://tadpology.com/moss-and-mist/"
+  site-url: "https://mossandmistevents.com/"
   favicon: assets/favicon.svg
   navbar:
     background: transparent

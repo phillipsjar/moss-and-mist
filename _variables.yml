@@ -1,5 +1,5 @@
 # Text used in more than one place. Safe to edit; keep the quotes.
 business_name: "Moss & Mist"
 contact_email: "emilystrack96@gmail.com"   # Temporary: swap for a business address (like hello@yourdomain) once there is a domain
-site_url: "https://tadpology.com/moss-and-mist/"
+site_url: "https://mossandmistevents.com/"
 web3forms_key: "57ce0b84-5fc2-4349-bd2d-cf693f0e9d36"   # Public by design. Requested with emilystrack96@gmail.com on web3forms.com; the key may need renewing if the site address changes

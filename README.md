@@ -8,13 +8,13 @@ Quarto website, hosted on GitHub Pages, built by GitHub Actions on every push to
 - `filters/site.lua`: builds package cards, review cards and event photo grids from the form fields in each page's front matter: `packages`, `reviews`, `photos` (events) or `photo` (About). It deliberately does not rely on a `kind:` field, because Pages CMS rewrites front matter.
 - `scripts/prepare_photos.py`: runs before render. Only when `CI=true` (GitHub) it shrinks `photos/*` to 1800 px and strips GPS/camera data. Locally it does nothing, so originals are safe.
 - `scripts/check.py`: preflight run in Actions. Plain-language failures.
-- Contact form: Web3Forms (free plan, 250 submissions a month) posts to Emily's Gmail using the access key `web3forms_key` in `_variables.yml`. The key is public by design and was requested against the tadpology.com address, so request a new one when the domain changes. No copy goes to the sender (decided: email only for now). FormSubmit.co was tried first and its server hung, so it was dropped.
+- Contact form: Web3Forms (free plan, 250 submissions a month) posts to Emily's Gmail using the access key `web3forms_key` in `_variables.yml`. The key is public by design and was requested against the tadpology.com address. If submissions stop arriving after the move to mossandmistevents.com, request a new key for the new address. No copy goes to the sender (decided: email only for now). FormSubmit.co was tried first and its server hung, so it was dropped.
 - Fonts are self-hosted (OFL) in `assets/fonts/`.
 
 ## Placeholders to replace before launch
 - `contact_email` in `_variables.yml` is Emily's Gmail for now; swap for a domain address once the domain exists.
 - Everything marked PLACEHOLDER or SAMPLE (pages, sample events, sample photos `photos/sample-*.jpg`).
-- `site-url` / `site_url` when the real domain arrives; add a `CNAME` file and list it under `project.resources`.
+- A business email address (replace the Gmail in `contact_email`) once one exists on the domain.
 
 ## Hosting
-Project repo, so it appears at `https://tadpology.com/<repo>/` while tadpology.com is the custom domain on the user site. Keep links relative; no root-absolute `/assets/...`.
+Project repo with its own custom domain, `mossandmistevents.com` (set in the repo's Settings > Pages, since the site is deployed by Actions and a CNAME file is ignored). `site-url` and `site_url` are `https://mossandmistevents.com/`. Keep links relative; no root-absolute `/assets/...`. The old address `tadpology.com/moss-and-mist/` redirects to the new domain once the custom domain is set.
