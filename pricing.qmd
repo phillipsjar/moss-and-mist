@@ -132,6 +132,11 @@ packages:
       - Free consultation to ensure I am a good fit for your event!
       - 5 meetings to discuss planning needs, event decor, and timeline
       - Timeline Build
+      - Help acquiring your venue and vendors
+      - Communication with vendors
+      - >-
+        Planning your decor and rentals with you to make your vision come to
+        life
       - Full coordination of the day's event (set up and tear down included)
     note: Assistant not included. Price varies with event.
 ---
