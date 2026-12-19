@@ -21,7 +21,7 @@ pillars:
       handle them with discretion.
 events_title: Recent events
 strip:
-  - /photos/sample-3.jpg
-  - /photos/sample-5.jpg
+  - /photos/tentnight-large-1.jpeg
+  - /photos/ejbestreceptionlarge.jpeg
 cta_title: Let's plan something
 ---
