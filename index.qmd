@@ -10,8 +10,8 @@ welcome_text: >-
 pillars:
   - title: Planning
     text: >-
-      We're here to help you plan it all from venue and vendors to timelines and
-      tablescapes.
+      We're here to help you plan it all, from venue and vendors to timelines
+      and tablescapes.
   - title: Design
     text: Let your dreams come to life through decor, colors, and lighting.
   - title: Coordination
