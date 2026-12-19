@@ -6,12 +6,12 @@ description: >-
   decor with a breathtaking lake overlook backdrop.
 image: /photos/tentnight-large.jpeg
 photos:
-  - /photos/dessert-large.jpeg
+  - /photos/welcomesign-large.jpeg
+  - /photos/ceremony-large-2.jpeg
+  - /photos/tentday-large.jpeg
   - /photos/guesttable-large.jpeg
   - /photos/tablerec-large.jpeg
-  - /photos/ceremony-large-2.jpeg
-  - /photos/welcomesign-large.jpeg
   - /photos/roundtable-large.jpeg
-  - /photos/tentday-large.jpeg
+  - /photos/dessert-large.jpeg
 ---
 Venue: [The Seneca Ridge](https://www.senecaridgeevents.com/)
