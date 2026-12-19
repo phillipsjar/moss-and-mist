@@ -41,7 +41,10 @@ for p in sorted(ROOT.glob("**/*.qmd")):
     if rel.name != "index.qmd" and not re.search(r"^title:", fm, re.M):
         problems.append(f"{rel}: this page has no title. Add a Title in the form at the top.")
     if "SAMPLE" in fm.upper() or "SAMPLE" in p.name.upper():
-        notes.append(f"{rel}: this is a sample page. Delete it when real events are added.")
+        if rel.name == "index.qmd":
+            notes.append(f"{rel}: the home page still shows sample photos. Swap in real ones.")
+        else:
+            notes.append(f"{rel}: this is a sample page. Delete it when real events are added.")
     if re.search(r"^kind:\s*event", fm, re.M):
         for ph in re.findall(r"^\s*-\s*(\S*photos/[^\s]+)", fm, re.M):
             name = ph.strip("\"'").split("/")[-1]

@@ -2,6 +2,7 @@
 title: Pricing Packages
 packages:
   - name: Aspen Package
+    group: Coordination Only Packages
     price: $1,500
     summary: >-
       This is for couples who do not need help planning and have help for either
@@ -24,6 +25,7 @@ packages:
       Additional hours available upon request at $150/hour rate.
       Assistant not included. Can be added for $200.
   - name: Wildflower Package
+    group: Coordination Only Packages
     price: $2,300
     summary: >-
       This package is for couples who don't need help planning and need a
@@ -42,6 +44,7 @@ packages:
       - Assistant included
     note: This package is highly recommended if opting for coordination only.
   - name: Waterfall Package
+    group: Partial Planning and Coordination Packages
     price: $2,500
     summary: >-
       This is a partial planning package which includes some help with planning
@@ -64,6 +67,7 @@ packages:
       Additional hours available upon request at $150/hour rate.
       Assistant not included. Can be added for $200.
   - name: Rainforest Package
+    group: Partial Planning and Coordination Packages
     price: $3,300
     summary: >
       This is a partial planning package which includes some help with planning
@@ -84,6 +88,7 @@ packages:
       This package is highly recommended if opting for partial planning and
       coordination.
   - name: Starlight Package
+    group: Full Coordination and Planning Package
     price: $5,000
     summary: >-
       This is our top-tier all inclusive package that includes full planning as

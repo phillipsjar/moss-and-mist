@@ -2,62 +2,26 @@
 pagetitle: Moss & Mist | Event Planning
 description: Event planning with an enchanted-forest feel.
 page-layout: full
+tagline: Enchanted celebrations, natural magic
+welcome_title: Welcome
+welcome_text: >-
+  We are inspired by nature and whimsy. From DIY to full-service events, let's
+  make your vision come to life.
+pillars:
+  - title: Planning
+    text: >-
+      We're here to help you plan it all from venue and vendors to timelines and
+      tablescapes.
+  - title: Design
+    text: Let your dreams come to life through decor, colors, and lighting.
+  - title: Coordination
+    text: >-
+      We'll ensure the day of your event runs smoothly and on time so you don't
+      even have to think about it. We'll problem solve as issues arise and
+      handle them with discretion.
+events_title: Recent events
+strip:
+  - /photos/sample-3.jpg
+  - /photos/sample-5.jpg
+cta_title: Let's plan something
 ---
-::: {.hero}
-
-# Moss &amp; Mist {.unnumbered}
-
-::: {.tagline}  
-Enchanted celebrations, natural magic  
-::
-
-[See the gallery](gallery.qmd){.btn} [Plan an event](contact.qmd){.btn .btn-ghost}
-:::
-
-::: {.home-section}
-
-## Welcome
-
-We are inspired by nature and whimsy. From DIY to full-service events, let's make your vision come to life.  
-:::
-
-::: {.pillars}
-::: {.pillar}
-
-### Planning
-
-We're here to help you plan it all from venue and vendors to timelines and tablescapes.  
-:::  
-::: {.pillar}
-
-### Design
-
-Let your dreams come to life through decor, colors, and lighting.  
-:::  
-::: {.pillar}
-
-### Coordination
-
-We'll ensure the day of your event runs smoothly and on time so you don't even have to think about it. We'll problem solve as issues arise and handle them with discretion.  
-:::  
-:::
-
-::: {.home-section}
-
-## Recent events
-
-:::
-
-::: {.strip}
-
-![SAMPLE photo, replace](/photos/sample-3.jpg)
-
-![SAMPLE photo, replace](/photos/sample-5.jpg)
-:::
-
-::: {.home-section}
-
-## Let's plan something
-
-[Get in touch](contact.qmd){.btn}
-:::

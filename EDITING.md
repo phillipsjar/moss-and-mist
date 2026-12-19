@@ -17,6 +17,12 @@ You can do everything below in a web browser. You do not need to install anythin
 3. Click **Save** (top right).
 4. Wait about three minutes. Then refresh the page on the real website.
 
+## Change the words or photos on the Home page
+
+1. Click **Home page**. It is a set of boxes: the short line under the title, the welcome text, the three boxes (Planning, Design, Coordination), the photo row and the bottom heading.
+2. To swap the photos in the row, use the **Photos in the row** box: remove one, or use the upload button to add your own.
+3. Click **Save**.
+
 ## Add or change the photo on the About page
 
 1. Click **About page**.
@@ -46,7 +52,8 @@ Photos can be JPG, PNG or WEBP, up to 8 MB each. Photos straight from a phone ar
 
 1. Click **Pricing packages** or **Reviews**.
 2. Change the boxes, or use **Add an entry** to add a new package or review.
-3. Click **Save**.
+3. For each package, pick its section in **Which section does it go in?** (Coordination Only, Partial Planning and Coordination, or Full Coordination and Planning). The website shows the packages grouped under those headings.
+4. Click **Save**.
 
 ## Undo a mistake
 

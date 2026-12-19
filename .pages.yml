@@ -52,6 +52,14 @@ content:
         list: true
         fields:
           - { name: name, label: Package name, type: string }
+          - name: group
+            label: Which section does it go in?
+            type: select
+            options:
+              values:
+                - Coordination Only Packages
+                - Partial Planning and Coordination Packages
+                - Full Coordination and Planning Package
           - { name: price, label: Price, type: string }
           - { name: summary, label: Short description, type: text }
           - { name: includes, label: What is included (one per line item), type: string, list: true }
@@ -84,7 +92,19 @@ content:
       - { name: pagetitle, type: string, hidden: true }
       - { name: description, type: string, hidden: true }
       - { name: page-layout, type: string, hidden: true }
-      - { name: body, label: Text, type: rich-text }
+      - { name: tagline, label: Short line under the title, type: string }
+      - { name: welcome_title, label: Welcome heading, type: string }
+      - { name: welcome_text, label: Welcome text, type: text }
+      - name: pillars
+        label: The three boxes (Planning, Design, Coordination)
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Box heading, type: string }
+          - { name: text, label: Box text, type: text }
+      - { name: events_title, label: Heading above the photo row, type: string }
+      - { name: strip, label: Photos in the row (upload or pick; any number), type: image, options: { multiple: true } }
+      - { name: cta_title, label: Heading at the bottom, type: string }
 
   - name: contact
     label: Contact page
