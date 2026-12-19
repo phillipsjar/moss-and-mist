@@ -2,7 +2,7 @@
 pagetitle: Moss & Mist | Event Planning
 description: Event planning with an enchanted-forest feel.
 page-layout: full
-tagline: Enchanted celebrations, natural magic
+tagline: Enchanted celebrations, nature's magic
 welcome_title: Welcome
 welcome_text: >-
   We are inspired by nature and whimsy. From DIY to full-service events, let's
