@@ -18,3 +18,7 @@ Quarto website, hosted on GitHub Pages, built by GitHub Actions on every push to
 
 ## Hosting
 Project repo with its own custom domain, `mossandmistevents.com` (set in the repo's Settings > Pages, since the site is deployed by Actions and a CNAME file is ignored). `site-url` and `site_url` are `https://mossandmistevents.com/`. Keep links relative; no root-absolute `/assets/...`. The old address `tadpology.com/moss-and-mist/` redirects to the new domain once the custom domain is set.
+
+## Page layout notes
+- The Home, Contact and Thank-you pages are built by `filters/site.lua` from their form fields (the contact form markup lives in the filter and reads the email, key and address from `_variables.yml`). Pages CMS drops anything it does not know about, so every visible word is a declared field in `.pages.yml`.
+- The gallery listing settings live in `gallery/_metadata.yml`, not in the page, so saving the Gallery page in the CMS cannot erase them.

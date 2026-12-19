@@ -1,8 +1,6 @@
----
-title: "Gallery"
-description: "A look at past events."
+# DON'T EDIT. Ask Jack. The gallery layout. Kept here so saving the Gallery page in the CMS cannot erase it.
 listing:
-  contents: events
+  contents: "../events/*.qmd"
   type: grid
   sort: "date desc"
   fields: [image, title, date, description]
@@ -13,4 +11,3 @@ listing:
   sort-ui: false
   filter-ui: false
   page-size: 12
----

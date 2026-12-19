@@ -1,7 +1,12 @@
 ---
-title: "Contact"
+title: Contact
+intro: Questions or booking inquiries are welcome. Send a message with the form below.
+email_line: You can email me directly at
+name_label: Your name
+email_label: Your email
+event_type_label: Type of event
+event_type_hint: Wedding, birthday, corporate...
+event_date_label: Event date (if you know it)
+message_label: Tell me about your event
+button_text: Send inquiry
 ---
-
-Questions or booking inquiries are welcome. You can email directly at [{{< var contact_email >}}](mailto:{{< var contact_email >}}) or send a message with the form below.
-
-{{< include _includes/contact-form.md >}}

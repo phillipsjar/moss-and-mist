@@ -23,6 +23,10 @@ You can do everything below in a web browser. You do not need to install anythin
 2. To swap the photos in the row, use the **Photos in the row** box: remove one, or use the upload button to add your own.
 3. Click **Save**.
 
+## Change the words on the Home, Contact, Thank-you and Gallery pages
+
+Every word on these pages has its own box in the left menu: **Home page**, **Contact page**, **Thank-you page** and **Gallery page**. This includes the big title, the button labels, and the labels on the contact form. Change the words, then click **Save**. The only words you can't change here are the menu at the top and the footer, since they are on every page. Ask Jack for those.
+
 ## Add or change the photo on the About page
 
 1. Click **About page**.
@@ -52,7 +56,7 @@ Photos can be JPG, PNG or WEBP, up to 8 MB each. Photos straight from a phone ar
 
 1. Click **Pricing packages** or **Reviews**.
 2. Change the boxes, or use **Add an entry** to add a new package or review.
-3. For each package, pick its section in **Which section does it go in?** (Coordination Only, Partial Planning and Coordination, or Full Coordination and Planning). The website shows the packages grouped under those headings.
+3. For each package, type its section in **Section heading**. Packages with exactly the same heading are shown together under it, so copy and paste the heading to keep them matching. To rename a section, change the heading on each package in it.
 4. Click **Save**.
 
 ## Undo a mistake

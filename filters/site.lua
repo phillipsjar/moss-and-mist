@@ -1,6 +1,6 @@
 -- DON'T EDIT. Ask Jack.
 -- Builds the cards and photo grids from the form fields at the top of a page.
--- Which kind of page it is comes from which fields the page has (pillars, packages, reviews, photos, photo).
+-- Which kind of page it is comes from which fields the page has (pillars, email_line, thanks_message, packages, reviews, photos, photo).
 
 local function str(x) return pandoc.utils.stringify(x) end
 local function esc(s)
@@ -8,12 +8,6 @@ local function esc(s)
   return s
 end
 local function nl2br(s) return (esc(s):gsub("\n", "<br>")) end
-
-local GROUP_ORDER = {
-  "Coordination Only Packages",
-  "Partial Planning and Coordination Packages",
-  "Full Coordination and Planning Package",
-}
 
 local function package_card(p)
   local items = {}
@@ -28,14 +22,12 @@ local function package_card(p)
     "</div>"})
 end
 
--- Packages are shown under their group heading. Groups appear in the order
--- above; any package with no group (or a new group name) is shown after them.
+-- Packages are shown under their section heading, in the order the headings
+-- first appear. Packages with the same heading are shown together.
 local function packages(meta)
-  local buckets, order = {}, {}
-  for _, g in ipairs(GROUP_ORDER) do buckets[g] = {}; order[#order + 1] = g end
-  local loose = {}
+  local buckets, order, loose = {}, {}, {}
   for _, p in ipairs(meta.packages or {}) do
-    local g = p.group and str(p.group) or ""
+    local g = p.group and str(p.group):match("^%s*(.-)%s*$") or ""
     if g == "" then loose[#loose + 1] = p
     else
       if not buckets[g] then buckets[g] = {}; order[#order + 1] = g end
@@ -101,10 +93,12 @@ local function home(meta)
   local blocks = {}
   local function raw(h) blocks[#blocks + 1] = pandoc.RawBlock("html", h) end
 
-  raw('<div class="hero"><div class="hero-title" role="heading" aria-level="1">Moss &amp; Mist</div>'
+  local function t(k, default) return f(k) ~= "" and f(k) or default end
+  raw('<div class="hero"><div class="hero-title" role="heading" aria-level="1" data-sub="'
+    .. esc(f("hero_subtitle")) .. '">' .. esc(t("hero_title", "Moss & Mist")) .. "</div>"
     .. (f("tagline") ~= "" and ('<div class="tagline"><p>' .. nl2br(f("tagline")) .. "</p></div>") or "")
-    .. '<p><a class="btn" href="gallery.html">See the gallery</a> '
-    .. '<a class="btn btn-ghost" href="contact.html">Plan an event</a></p></div>')
+    .. '<p><a class="btn" href="gallery/index.html">' .. esc(t("hero_button_1", "See the gallery")) .. "</a> "
+    .. '<a class="btn btn-ghost" href="contact.html">' .. esc(t("hero_button_2", "Plan an event")) .. "</a></p></div>")
 
   if f("welcome_text") ~= "" or f("welcome_title") ~= "" then
     raw('<div class="home-section"><h2>' .. esc(f("welcome_title")) .. "</h2><p>"
@@ -138,8 +132,65 @@ local function home(meta)
   end
 
   raw('<div class="home-section"><h2>' .. esc(f("cta_title")) .. "</h2>"
-    .. '<p><a class="btn" href="contact.html">Get in touch</a></p></div>')
+    .. '<p><a class="btn" href="contact.html">' .. esc(t("cta_button", "Get in touch")) .. "</a></p></div>")
   return pandoc.Blocks(blocks)
+end
+
+
+-- Reads the few settings the contact form needs from _variables.yml.
+local function read_vars()
+  local v = {}
+  local fh = io.open("_variables.yml", "r")
+  if not fh and quarto and quarto.project and quarto.project.directory then
+    fh = io.open(quarto.project.directory .. "/_variables.yml", "r")
+  end
+  if fh then
+    for line in fh:lines() do
+      local k, val = line:match('^([%w_]+):%s*"([^"]*)"')
+      if not k then k, val = line:match('^([%w_]+):%s*([^%s#]+)') end
+      if k then v[k] = val end
+    end
+    fh:close()
+  end
+  return v
+end
+
+local function contact(meta)
+  local v = read_vars()
+  local function f(k, d) local x = meta[k] and str(meta[k]) or ""; return x ~= "" and x or d end
+  local email = v.contact_email or ""
+  local out = {}
+  if f("intro", "") ~= "" then out[#out + 1] = "<p>" .. nl2br(f("intro", "")) .. "</p>" end
+  if email ~= "" then
+    out[#out + 1] = "<p>" .. esc(f("email_line", "Email me directly at")) .. ' <a href="mailto:'
+      .. esc(email) .. '">' .. esc(email) .. "</a></p>"
+  end
+  out[#out + 1] = table.concat({
+    '<form class="contact-form" action="https://api.web3forms.com/submit" method="POST">',
+    '<input type="hidden" name="access_key" value="', esc(v.web3forms_key or ""), '">',
+    '<input type="hidden" name="subject" value="New inquiry from the Moss &amp; Mist website">',
+    '<input type="hidden" name="from_name" value="Moss &amp; Mist website">',
+    '<input type="hidden" name="redirect" value="', esc(v.site_url or ""), 'thanks.html">',
+    '<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">',
+    '<label for="f-name">', esc(f("name_label", "Your name")), '</label>',
+    '<input id="f-name" name="name" type="text" required autocomplete="name">',
+    '<label for="f-email">', esc(f("email_label", "Your email")), '</label>',
+    '<input id="f-email" name="email" type="email" required autocomplete="email">',
+    '<label for="f-type">', esc(f("event_type_label", "Type of event")), '</label>',
+    '<input id="f-type" name="event_type" type="text" placeholder="', esc(f("event_type_hint", "Wedding, birthday, corporate...")), '">',
+    '<label for="f-date">', esc(f("event_date_label", "Event date (if you know it)")), '</label>',
+    '<input id="f-date" name="event_date" type="text">',
+    '<label for="f-msg">', esc(f("message_label", "Tell me about your event")), '</label>',
+    '<textarea id="f-msg" name="message" rows="6" required></textarea>',
+    '<button class="btn" type="submit">', esc(f("button_text", "Send inquiry")), '</button>',
+    '</form>'})
+  return pandoc.RawBlock("html", table.concat(out, "\n"))
+end
+
+local function thanks(meta)
+  local msg = str(meta.thanks_message)
+  local btn = (meta.thanks_button and str(meta.thanks_button) ~= "") and str(meta.thanks_button) or "Back to the home page"
+  return pandoc.RawBlock("html", "<p>" .. nl2br(msg) .. '</p><p><a class="btn" href="index.html">' .. esc(btn) .. "</a></p>")
 end
 
 -- The page type is worked out from which form fields the page has, so it
@@ -147,6 +198,8 @@ end
 function Pandoc(doc)
   local m = doc.meta
   if m.pillars then doc.blocks = home(m)
+  elseif m.email_line then doc.blocks:insert(contact(m))
+  elseif m.thanks_message then doc.blocks:insert(thanks(m))
   elseif m.packages then doc.blocks:insert(packages(m))
   elseif m.reviews then doc.blocks:insert(reviews(m))
   elseif m.photos then doc.blocks:insert(event(m))

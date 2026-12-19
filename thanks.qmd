@@ -1,8 +1,6 @@
 ---
-title: "Thank you"
+title: Thank you
 search: false
+thanks_message: Your message is on its way. Thank you for getting in touch.
+thanks_button: Back to the home page
 ---
-
-Your message is on its way. Thank you for getting in touch.
-
-[Back to the home page](index.qmd){.btn}

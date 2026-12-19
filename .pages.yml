@@ -52,15 +52,7 @@ content:
         list: true
         fields:
           - { name: name, label: Package name, type: string }
-          - name: group
-            label: Which section does it go in?
-            type: select
-            options:
-              values:
-                - Coordination Only Packages
-                - Partial Planning and Coordination Packages
-                - Full Coordination and Planning Package
-          - { name: price, label: Price, type: string }
+          - { name: group, label: Section heading (packages with the same heading are shown together), type: string }
           - { name: summary, label: Short description, type: text }
           - { name: includes, label: What is included (one per line item), type: string, list: true }
           - { name: note, label: Small note (optional), type: text }
@@ -92,7 +84,11 @@ content:
       - { name: pagetitle, type: string, hidden: true }
       - { name: description, type: string, hidden: true }
       - { name: page-layout, type: string, hidden: true }
+      - { name: hero_title, label: Big title at the top, type: string }
+      - { name: hero_subtitle, label: Small word under the big title, type: string }
       - { name: tagline, label: Short line under the title, type: string }
+      - { name: hero_button_1, label: First button (goes to the gallery), type: string }
+      - { name: hero_button_2, label: Second button (goes to contact), type: string }
       - { name: welcome_title, label: Welcome heading, type: string }
       - { name: welcome_text, label: Welcome text, type: text }
       - name: pillars
@@ -105,6 +101,7 @@ content:
       - { name: events_title, label: Heading above the photo row, type: string }
       - { name: strip, label: Photos in the row (upload or pick; any number), type: image, options: { multiple: true } }
       - { name: cta_title, label: Heading at the bottom, type: string }
+      - { name: cta_button, label: Button at the bottom (goes to contact), type: string }
 
   - name: contact
     label: Contact page
@@ -112,5 +109,34 @@ content:
     path: contact.qmd
     format: yaml-frontmatter
     fields:
-      - { name: title, type: string, hidden: true }
-      - { name: body, label: Text, type: rich-text }
+      - { name: title, label: Page title, type: string }
+      - { name: intro, label: Text at the top, type: text }
+      - { name: email_line, label: Words before your email address, type: string }
+      - { name: name_label, label: Form - name box, type: string }
+      - { name: email_label, label: Form - email box, type: string }
+      - { name: event_type_label, label: Form - type of event box, type: string }
+      - { name: event_type_hint, label: Form - grey example text in the type of event box, type: string }
+      - { name: event_date_label, label: Form - event date box, type: string }
+      - { name: message_label, label: Form - message box, type: string }
+      - { name: button_text, label: Form - send button, type: string }
+
+  - name: thanks
+    label: Thank-you page (shown after someone sends the form)
+    type: file
+    path: thanks.qmd
+    format: yaml-frontmatter
+    fields:
+      - { name: title, label: Page title, type: string }
+      - { name: search, type: boolean, hidden: true }
+      - { name: thanks_message, label: Message, type: text }
+      - { name: thanks_button, label: Button, type: string }
+
+  - name: gallery
+    label: Gallery page (heading and intro)
+    type: file
+    path: gallery/index.qmd
+    format: yaml-frontmatter
+    fields:
+      - { name: title, label: Page title, type: string }
+      - { name: description, type: string, hidden: true }
+      - { name: body, label: Intro text (optional), type: rich-text }

@@ -148,7 +148,7 @@ body #title-block-header .quarto-title-meta { display: none !important; }
   letter-spacing: 0.42em; text-indent: 0.42em; text-transform: uppercase; opacity: 0.8; margin-top: 0.15rem;
 }
 .hero .hero-title::after {
-  content: "Events"; display: block; font-family: "Jost", sans-serif; font-size: 0.26em; font-weight: 400;
+  content: attr(data-sub); display: block; font-family: "Jost", sans-serif; font-size: 0.26em; font-weight: 400;
   letter-spacing: 0.5em; text-indent: 0.5em; text-transform: uppercase; opacity: 0.85; margin-top: 0.5rem;
 }
 

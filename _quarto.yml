@@ -19,7 +19,7 @@ website:
       - text: "About"
         href: about.qmd
       - text: "Gallery"
-        href: gallery.qmd
+        href: gallery/index.qmd
       - text: "Pricing Packages"
         href: pricing.qmd
       - text: "Reviews"
