@@ -6,8 +6,8 @@ image: /photos/jafulldinner-large.jpeg
 photos:
   - /photos/jatable2-large.jpeg
   - /photos/jaseatingchart-large.jpeg
-  - /photos/japlacesetting-large.jpeg
   - /photos/jafulldinner-large-1.jpeg
+  - /photos/japlacesetting-large.jpeg
   - /photos/jasideview-large.jpeg
   - /photos/jasideview2-large.jpeg
   - /photos/jaceremony-large.jpeg
