@@ -4,10 +4,9 @@ description: Event planning with an enchanted-forest feel.
 page-layout: full
 hero_title: Moss & Mist
 hero_subtitle: Events
+tagline: Make your celebrations magical
 hero_button_1: See the gallery
 hero_button_2: Plan an event
-cta_button: Get in touch
-tagline: Enchanted celebrations, nature's magic
 welcome_title: Welcome
 welcome_text: >-
   At Moss & Mist Events we are inspired by nature and whimsy. From DIY to
@@ -30,4 +29,5 @@ strip:
   - /photos/tentnight-large-1.jpeg
   - /photos/ejbestreceptionlarge.jpeg
 cta_title: Let's plan something
+cta_button: Get in touch
 ---
