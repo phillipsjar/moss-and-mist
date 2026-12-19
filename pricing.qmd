@@ -2,8 +2,7 @@
 title: Pricing Packages
 packages:
   - name: Aspen Package
-    group: Coordination Only Packages
-    price: $1,500
+    group: Day Of Coordination
     summary: >-
       This is for couples who do not need help planning and have help for either
       set up or tear down of the event. These couples just need a coordinator
@@ -25,8 +24,7 @@ packages:
       Additional hours available upon request at $150/hour rate.
       Assistant not included. Can be added for $200.
   - name: Wildflower Package
-    group: Coordination Only Packages
-    price: $2,300
+    group: Day Of Coordination
     summary: >-
       This package is for couples who don't need help planning and need a
       coordinator for their event from setup to tear down.
@@ -44,8 +42,7 @@ packages:
       - Assistant included
     note: This package is highly recommended if opting for coordination only.
   - name: Waterfall Package
-    group: Partial Planning and Coordination Packages
-    price: $2,500
+    group: Partial Planning and Coordination
     summary: >-
       This is a partial planning package which includes some help with planning
       and 8 hours of coordination on the day of the event. These couples will
@@ -67,8 +64,7 @@ packages:
       Additional hours available upon request at $150/hour rate.
       Assistant not included. Can be added for $200.
   - name: Rainforest Package
-    group: Partial Planning and Coordination Packages
-    price: $3,300
+    group: Partial Planning and Coordination
     summary: >
       This is a partial planning package which includes some help with planning
       and 12-14 hours of coordination on the day of the event. Full set up and
@@ -88,8 +84,7 @@ packages:
       This package is highly recommended if opting for partial planning and
       coordination.
   - name: Starlight Package
-    group: Full Coordination and Planning Package
-    price: $5,000
+    group: Full Planning and Coordination
     summary: >-
       This is our top-tier all inclusive package that includes full planning as
       you need it and coordination from start to finish.
