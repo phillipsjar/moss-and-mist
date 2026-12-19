@@ -12,3 +12,4 @@ photos:
   - /photos/kitzsweetheart2-large.jpeg
   - /photos/kitzseatingchart-large.jpeg
 ---
+Venue: [Ithaca Farmers Market](https://ithacamarket.com/)
