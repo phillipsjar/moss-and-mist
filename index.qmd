@@ -5,8 +5,8 @@ page-layout: full
 tagline: Enchanted celebrations, nature's magic
 welcome_title: Welcome
 welcome_text: >-
-  We are inspired by nature and whimsy. From DIY to full-service events, let's
-  make your vision come to life.
+  At Moss & Mist Events we are inspired by nature and whimsy. From DIY to
+  full-service events, let's make your vision come to life.
 pillars:
   - title: Planning
     text: >-
