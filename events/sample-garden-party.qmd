@@ -7,9 +7,9 @@ description: >-
 image: /photos/kitztables-large.jpeg
 photos:
   - /photos/kitztables-large-1.jpeg
-  - /photos/kitztable-large.jpeg
+  - /photos/kitzseatingchart-large.jpeg
   - /photos/kitzsweetheart-large.jpeg
   - /photos/kitzsweetheart2-large.jpeg
-  - /photos/kitzseatingchart-large.jpeg
+  - /photos/kitztable-large.jpeg
 ---
 Venue: [Ithaca Farmers Market](https://ithacamarket.com/)
