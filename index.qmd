@@ -17,7 +17,7 @@ pillars:
   - title: Coordination
     text: >-
       We'll ensure the day of your event runs smoothly and on time so you don't
-      have to worry.
+      have to worry about a thing.
 events_title: Recent events
 strip:
   - /photos/tentnight-large-1.jpeg
