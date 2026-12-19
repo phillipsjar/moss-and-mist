@@ -1,0 +1,22 @@
+---
+title: Lauren & Chris
+date: 2026-09-26
+description: >-
+  This western-themed wedding was full of life. The western hat bar and other
+  activities were a hit!
+image: /photos/lctable-large.jpeg
+photos:
+  - /photos/lctable-large-1.jpeg
+  - /photos/lcdinner-large.jpeg
+  - /photos/lccenterpiece-large.jpeg
+  - /photos/lcplacesetting-large.jpeg
+  - /photos/lcdinner2-large.jpeg
+  - /photos/lctable2-large.jpeg
+  - /photos/lcbar-large.jpeg
+  - /photos/lcapps-large.jpeg
+  - /photos/lcsunset-large.jpeg
+  - /photos/lccupcake-large.jpeg
+  - /photos/lcdessert2-large.jpeg
+  - /photos/lcdessert3-large.jpeg
+---
+Venue: [Off Leash Brewing](https://flxoffleashbrewing.com/)
