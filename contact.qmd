@@ -2,7 +2,8 @@
 title: Contact
 intro: >-
   Questions and booking inquiries are welcome. Please send me a message with the
-  form below or contact me through my email.
+  form below or contact me through my email. I can't wait to hear about your
+  event and I'll be in touch with you soon!
 email_line: Or you can email me directly at
 name_label: Your name
 email_label: Your email
