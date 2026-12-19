@@ -1,0 +1,15 @@
+---
+title: Jake & Anna
+date: 2026-06-20
+description: This State Park wedding was full of nature elements in a gorgeous setting.
+image: /photos/jafulldinner-large.jpeg
+photos:
+  - /photos/jatable2-large.jpeg
+  - /photos/jaseatingchart-large.jpeg
+  - /photos/jatableheic-large.jpeg
+  - /photos/jasideview-large.jpeg
+  - /photos/jasideview2-large.jpeg
+  - /photos/japlacesetting-large.jpeg
+  - /photos/jaceremony-large.jpeg
+---
+Venue: [Robert H. Treman State Park](https://parks.ny.gov/visit/state-parks/robert-h-treman-state-park)
