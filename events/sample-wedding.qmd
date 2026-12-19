@@ -7,22 +7,22 @@ description: >-
   brought together this enchanted forest wedding.
 image: /photos/riverwedding123-large.jpeg
 photos:
-  - /photos/reception5-large.jpeg
-  - /photos/reception4-large.jpeg
-  - /photos/reception3-large.jpeg
-  - /photos/reception2-large.jpeg
-  - /photos/reception6-large.jpeg
-  - /photos/willowcup-large.jpeg
-  - /photos/firstlook-large.jpeg
-  - /photos/ceremony-large.jpeg
   - /photos/reception1-large-2.jpeg
-  - /photos/flatlay-large.jpeg
+  - /photos/reception6-large.jpeg
   - /photos/postceremony-large.jpeg
+  - /photos/flatlay-large.jpeg
+  - /photos/reception4-large.jpeg
   - /photos/riverdress-large.jpeg
-  - /photos/sweethearttable.jpg
-  - /photos/memorytable-large.jpeg
+  - /photos/reception3-large.jpeg
+  - /photos/reception5-large.jpeg
+  - /photos/reception2-large.jpeg
   - /photos/firstlook1-large.jpeg
+  - /photos/firstlook-large.jpeg
+  - /photos/willowcup-large.jpeg
+  - /photos/ceremony-large.jpeg
+  - /photos/sweethearttable.jpg
   - /photos/willowdance-large-1.jpeg
+  - /photos/memorytable-large.jpeg
 ---
 Photo credit: [beckymillerphotography](https://www.beckymillerphotography.com/)
 
