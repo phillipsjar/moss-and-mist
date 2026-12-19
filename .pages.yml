@@ -53,6 +53,7 @@ content:
         fields:
           - { name: name, label: Package name, type: string }
           - { name: group, label: Section heading (packages with the same heading are shown together), type: string }
+          - { name: price, label: Price, type: string }
           - { name: summary, label: Short description, type: text }
           - { name: includes, label: What is included (one per line item), type: string, list: true }
           - { name: note, label: Small note (optional), type: text }

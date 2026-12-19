@@ -15,7 +15,7 @@ local function package_card(p)
   return table.concat({
     '<div class="package-card">',
     "<h3>", esc(str(p.name or "")), "</h3>",
-    '<p class="price">', esc(str(p.price or "")), "</p>",
+    (p.price and str(p.price) ~= "") and ('<p class="price">' .. esc(str(p.price)) .. "</p>") or "",
     "<p>", nl2br(str(p.summary or "")), "</p>",
     (#items > 0) and ("<ul>" .. table.concat(items) .. "</ul>") or "",
     (p.note and str(p.note) ~= "") and ('<p class="note">' .. nl2br(str(p.note)) .. "</p>") or "",

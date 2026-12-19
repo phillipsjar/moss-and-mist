@@ -45,6 +45,10 @@ for p in sorted(ROOT.glob("**/*.qmd")):
             notes.append(f"{rel}: the home page still shows sample photos. Swap in real ones.")
         else:
             notes.append(f"{rel}: this is a sample page. Delete it when real events are added.")
+    if re.search(r"^packages:", fm, re.M):
+        for blk in re.split(r"^  - name:", fm, flags=re.M)[1:]:
+            if not re.search(r"^    price:", blk, re.M):
+                notes.append(f"{rel}: the package {blk.splitlines()[0].strip()!r} has no price.")
     if re.search(r"^kind:\s*event", fm, re.M):
         for ph in re.findall(r"^\s*-\s*(\S*photos/[^\s]+)", fm, re.M):
             name = ph.strip("\"'").split("/")[-1]
