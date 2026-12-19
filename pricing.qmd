@@ -17,7 +17,7 @@ packages:
         them and to answer their last minute questions.
       - Rehearsal Walkthrough
       - >-
-        8 hours on the day of the event (Set up or tear down included but often
+        8 hours on the day of the event (Set up OR tear down included but likely
         not both depending on length of the event)
       - Full coordination of the day's event
     note: |-
@@ -59,8 +59,8 @@ packages:
       - Packing List
       - Rehearsal Walkthrough
       - >-
-        8 hours on the day of the event (Set up or tear down of decor included
-        but often not both depending on length of the event)
+        8 hours on the day of the event (Set up OR tear down of decor included
+        but likely not both depending on length of the event)
       - Full coordination of the day's event
     note: |-
       You pick the hours you’d like me to be there for!
