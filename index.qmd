@@ -12,12 +12,12 @@ pillars:
     text: >-
       We're here to help you plan it all, from venue and vendors to timelines
       and tablescapes.
-  - title: Design
-    text: Let your dreams come to life through decor, colors, and lighting.
   - title: Coordination
     text: >-
       We'll ensure the day of your event runs smoothly and on time so you don't
       have to worry about a thing.
+  - title: Design
+    text: Let your dreams come to life through decor, colors, and lighting.
 events_title: Recent events
 strip:
   - /photos/tentnight-large-1.jpeg
