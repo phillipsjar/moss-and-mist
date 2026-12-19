@@ -116,9 +116,15 @@ packages:
     note: For the most stress-free wedding planning experience, choose this package!
   - name: Pine Cone Package
     group: Non-Wedding Packages
+    price: $150/hour
+    summary: This is a day of coordination package for all non-wedding events.
     includes:
       - Free consultation to ensure I am a good fit for your event!
+      - 2 meetings to discuss event decor and timeline
+      - Timeline Build
+      - Full coordination of the day's event (set up and tear down included)
+    note: Assistant not included. Price varies with event.
 ---
-Choose from any of our wedding pricing packages below and contact me to set up a free consultation if you're interested or have any questions. My travel fee is $250 + accommodations if venue is more than 1 hour from Ithaca, NY.
+Choose from any of our pricing packages below and contact me to set up a free consultation if you're interested or have any questions. My travel fee is $250 + accommodations if venue is more than 1 hour from Ithaca, NY.
 
-If you're looking for a non-wedding event package please contact me with some details about your event. Pricing is generally $150/hour for day of coordination of non-wedding events. If interested in planning for any travel, please see our travel tab.
+If you're interested in any travel planning, please contact me.
