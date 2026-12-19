@@ -4,12 +4,10 @@ date: 2026-10-03
 description: >-
   This Autumn Ithaca Farmer's Market wedding was one of a kind. It was purple,
   lacy, and full of fun!
-image: /photos/sample-1.jpg
+image: /photos/kitztables-large.jpeg
 photos:
-  - /photos/sample-1.jpg
-  - /photos/sample-2.jpg
-  - /photos/sample-3.jpg
-  - /photos/sample-4.jpg
-  - /photos/sample-5.jpg
-  - /photos/sample-6.jpg
+  - /photos/kitztable-large.jpeg
+  - /photos/kitzsweetheart-large.jpeg
+  - /photos/kitzsweetheart2-large.jpeg
+  - /photos/kitzseatingchart-large.jpeg
 ---
