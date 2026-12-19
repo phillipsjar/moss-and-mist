@@ -17,7 +17,9 @@ pillars:
       We'll ensure the day of your event runs smoothly and on time so you don't
       have to worry about a thing.
   - title: Design
-    text: Let your dreams come to life through decor, colors, and lighting.
+    text: >-
+      Let your dreams come to life through decor, color palettes, and thoughtful
+      details.
 events_title: Recent events
 strip:
   - /photos/tentnight-large-1.jpeg
