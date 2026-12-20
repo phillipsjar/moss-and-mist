@@ -17,4 +17,3 @@ reviews:
     name: Client name
     event: Event type
 ---
-What clients have said about working with Moss &amp; Mist Events.
