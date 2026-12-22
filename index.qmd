@@ -4,7 +4,7 @@ description: Event planning with an enchanted-forest feel.
 page-layout: full
 hero_title: Moss & Mist
 hero_subtitle: Events
-tagline: Bring a touch of nature's magic
+tagline: We bring a touch of nature's magic to your special moments
 hero_button_1: See the gallery
 hero_button_2: Plan an event
 welcome_title: Welcome
