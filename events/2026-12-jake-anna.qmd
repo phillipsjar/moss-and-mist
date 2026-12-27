@@ -14,3 +14,5 @@ photos:
   - /photos/jatableheic-large.jpeg
 ---
 Venue: [Robert H. Treman State Park](https://parks.ny.gov/visit/state-parks/robert-h-treman-state-park)
+
+Planner: [KM Lyon Events](https://kmlyonevents.com/)
