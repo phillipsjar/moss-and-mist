@@ -15,3 +15,5 @@ photos:
   - /photos/dessert-large.jpeg
 ---
 Venue: [The Seneca Ridge](https://www.senecaridgeevents.com/)
+
+Planner: [KM Lyon Events](https://kmlyonevents.com/)
