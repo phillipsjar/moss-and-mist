@@ -20,3 +20,5 @@ photos:
   - /photos/lcdessert3-large.jpeg
 ---
 Venue: [Off Leash Brewing](https://flxoffleashbrewing.com/)
+
+Planner: [KM Lyon Events](https://kmlyonevents.com/)
