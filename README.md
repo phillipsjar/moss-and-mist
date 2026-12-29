@@ -12,9 +12,8 @@ Quarto website, hosted on GitHub Pages, built by GitHub Actions on every push to
 - Fonts are self-hosted (OFL) in `assets/fonts/`.
 
 ## Placeholders to replace before launch
-- `contact_email` in `_variables.yml` is Emily's Gmail for now; swap for a domain address once the domain exists.
+- `contact_email` in `_variables.yml` is `emily@mossandmistevents.com` (shown on the Contact page; Cloudflare Email Routing forwards it to Emily's Gmail). The form itself delivers to the Gmail the Web3Forms key was requested with.
 - Everything marked PLACEHOLDER or SAMPLE (pages, sample events, sample photos `photos/sample-*.jpg`).
-- A business email address (replace the Gmail in `contact_email`) once one exists on the domain.
 
 ## Hosting
 Project repo with its own custom domain, `mossandmistevents.com` (set in the repo's Settings > Pages, since the site is deployed by Actions and a CNAME file is ignored). `site-url` and `site_url` are `https://mossandmistevents.com/`. Keep links relative; no root-absolute `/assets/...`. The old address `tadpology.com/moss-and-mist/` redirects to the new domain once the custom domain is set.
