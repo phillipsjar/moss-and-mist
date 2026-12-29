@@ -2,4 +2,4 @@
 business_name: "Moss & Mist"
 contact_email: "emily@mossandmistevents.com"   # Shown on the Contact page. Forwards to Emily's Gmail through Cloudflare Email Routing
 site_url: "https://mossandmistevents.com/"
-web3forms_key: "57ce0b84-5fc2-4349-bd2d-cf693f0e9d36"   # Public by design. Requested with emilystrack96@gmail.com on web3forms.com, so form messages are delivered to that Gmail. A key is tied to one email address; changing where the form delivers needs a new key
+web3forms_key: "660891d3-a768-4c62-88e1-beeb3d2141ab"   # Public by design. Requested on web3forms.com for emily@mossandmistevents.com (forwards to Emily's Gmail). A key is tied to one email address; changing where the form delivers needs a new key
