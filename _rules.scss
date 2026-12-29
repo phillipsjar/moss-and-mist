@@ -154,6 +154,9 @@ body #title-block-header .quarto-title-meta { display: none !important; }
 
 /* Pricing sections */
 .package-group { margin: 3rem 0 1rem; }
-.package-group > h2 { text-align: center; margin: 0 0 0.2rem; }
+.package-group > h2, .package-group > h3.package-group-title { text-align: center; margin: 0 0 0.2rem; }
+.package-group > h3.package-group-title { font-size: 1.6rem; }
+h2.package-category { text-align: center; margin: 3.5rem 0 0; font-size: 2.2rem; }
+h2.package-category + .package-group { margin-top: 1.5rem; }
 .package-group .package-grid { margin-top: 1.2rem; }
 .strip p { margin: 0; }

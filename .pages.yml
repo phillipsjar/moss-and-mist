@@ -52,6 +52,7 @@ content:
         list: true
         fields:
           - { name: name, label: Package name, type: string }
+          - { name: category, label: Big heading above the section (optional; shown once above the first section that uses it), type: string }
           - { name: group, label: Section heading (packages with the same heading are shown together), type: string }
           - { name: price, label: Price, type: string }
           - { name: summary, label: Short description, type: text }
@@ -66,6 +67,7 @@ content:
     format: yaml-frontmatter
     fields:
       - { name: title, type: string }
+      - { name: show_on_website, label: Show the Reviews tab and page on the website (turn on once there are real reviews), type: boolean }
       - name: reviews
         label: Reviews
         type: object

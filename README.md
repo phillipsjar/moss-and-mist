@@ -22,3 +22,4 @@ Project repo with its own custom domain, `mossandmistevents.com` (set in the rep
 ## Page layout notes
 - The Home, Contact and Thank-you pages are built by `filters/site.lua` from their form fields (the contact form markup lives in the filter and reads the email, key and address from `_variables.yml`). Pages CMS drops anything it does not know about, so every visible word is a declared field in `.pages.yml`.
 - The gallery listing settings live in `gallery/_metadata.yml`, not in the page, so saving the Gallery page in the CMS cannot erase them.
+- The Reviews tab is controlled by `show_on_website` in `reviews.qmd` (a CMS checkbox). `scripts/apply_switches.py` runs in the GitHub build only, on the throwaway checkout: if the switch is not `true` it removes the Reviews entry from `_quarto.yml` and deletes `reviews.qmd` before rendering. Local previews always show everything.

@@ -22,6 +22,8 @@ jobs:
       - run: pip install pillow
       - name: Check the site
         run: python scripts/check.py
+      - name: Apply page switches
+        run: python scripts/apply_switches.py
       - uses: quarto-dev/quarto-actions/setup@v2
         with:
           version: 1.10.18

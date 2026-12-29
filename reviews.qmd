@@ -1,5 +1,6 @@
 ---
 title: Reviews
+show_on_website: false
 reviews:
   - quote: >-
       SAMPLE reviews. Replace this with a real client quote, used with their

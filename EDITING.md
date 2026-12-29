@@ -32,7 +32,8 @@ Every word on these pages has its own box in the left menu: **Home page**, **Con
 1. Click **About page**.
 2. Under **Photo (optional)**, upload a photo. To remove it, clear the box.
 3. Under **Describe the photo**, type a few words, such as "Emily setting up a table outdoors".
-4. Click **Save**.
+4. To put a big heading above a group of sections (for example "Wedding Packages" above the three wedding sections), type it in **Big heading above the section** on those packages. It shows once, above the first section that uses it.
+5. Click **Save**.
 
 The photo sits beside your text on a computer, and above it on a phone.
 
@@ -58,6 +59,10 @@ Photos can be JPG, PNG or WEBP, up to 8 MB each. Photos straight from a phone ar
 2. Change the boxes, or use **Add an entry** to add a new package or review.
 3. For each package, type its section in **Section heading**. Packages with exactly the same heading are shown together under it, so copy and paste the heading to keep them matching. To rename a section, change the heading on each package in it.
 4. Click **Save**.
+
+## Show or hide the Reviews tab
+
+The Reviews tab is hidden on the website until you switch it on. Open **Reviews** in the left menu, add your reviews, and tick **Show the Reviews tab and page on the website**. Click **Save**. The tab appears after the usual few minutes. Untick it and save to hide it again. You can always see and edit the Reviews page here, whether or not it is shown on the website.
 
 ## Undo a mistake
 

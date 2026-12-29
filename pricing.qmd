@@ -2,6 +2,7 @@
 title: Pricing Packages
 packages:
   - name: Aspen Package
+    category: Wedding Packages
     group: Day Of Coordination
     price: $1,500
     summary: >-
@@ -25,6 +26,7 @@ packages:
       Additional hours available upon request at $150/hour rate.
       Assistant not included. Can be added for $200.
   - name: Wildflower Package
+    category: Wedding Packages
     group: Day Of Coordination
     price: $2,300
     summary: >-
@@ -44,6 +46,7 @@ packages:
       - Assistant included
     note: This package is highly recommended if opting for coordination only.
   - name: Waterfall Package
+    category: Wedding Packages
     group: Partial Planning and Coordination
     price: $2,500
     summary: >-
@@ -67,6 +70,7 @@ packages:
       Additional hours available upon request at $150/hour rate.
       Assistant not included. Can be added for $200.
   - name: Rainforest Package
+    category: Wedding Packages
     group: Partial Planning and Coordination
     price: $3,300
     summary: >
@@ -88,6 +92,7 @@ packages:
       This package is highly recommended if opting for partial planning and
       coordination.
   - name: Starlight Package
+    category: Wedding Packages
     group: Full Planning and Coordination
     price: $5,000
     summary: >-

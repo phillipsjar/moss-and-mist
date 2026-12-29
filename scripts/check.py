@@ -40,6 +40,8 @@ for p in sorted(ROOT.glob("**/*.qmd")):
         continue
     if rel.name != "index.qmd" and not re.search(r"^title:", fm, re.M):
         problems.append(f"{rel}: this page has no title. Add a Title in the form at the top.")
+    if rel.name == "reviews.qmd" and not re.search(r"^show_on_website:\s*[\"']?true", fm, re.M | re.I):
+        notes.append("reviews.qmd: the Reviews tab is switched off, so it is not on the website.")
     if "SAMPLE" in fm.upper() or "SAMPLE" in p.name.upper():
         if rel.name == "index.qmd":
             notes.append(f"{rel}: the home page still shows sample photos. Swap in real ones.")

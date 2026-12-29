@@ -23,28 +23,40 @@ local function package_card(p)
 end
 
 -- Packages are shown under their section heading, in the order the headings
--- first appear. Packages with the same heading are shown together.
+-- first appear. Packages with the same heading are shown together. An optional
+-- "big heading" (category) is shown above the first section that uses it.
 local function packages(meta)
   local buckets, order, loose = {}, {}, {}
+  local function trim(x) return x and str(x):match("^%s*(.-)%s*$") or "" end
   for _, p in ipairs(meta.packages or {}) do
-    local g = p.group and str(p.group):match("^%s*(.-)%s*$") or ""
+    local g, c = trim(p.group), trim(p.category)
     if g == "" then loose[#loose + 1] = p
     else
-      if not buckets[g] then buckets[g] = {}; order[#order + 1] = g end
-      table.insert(buckets[g], p)
+      local key = c .. "\1" .. g
+      if not buckets[key] then buckets[key] = {cat = c, group = g, list = {}}; order[#order + 1] = key end
+      table.insert(buckets[key].list, p)
     end
   end
   local out = {}
-  local function section(title, list)
-    if #list == 0 then return end
+  local last_cat = ""
+  for _, key in ipairs(order) do
+    local bk = buckets[key]
+    if bk.cat ~= "" and bk.cat ~= last_cat then
+      out[#out + 1] = '<h2 class="package-category">' .. esc(bk.cat) .. "</h2>"
+    end
+    last_cat = bk.cat
     out[#out + 1] = '<section class="package-group">'
-    if title then out[#out + 1] = "<h2>" .. esc(title) .. "</h2>" end
+    out[#out + 1] = "<" .. (bk.cat ~= "" and "h3" or "h2") .. ' class="package-group-title">' .. esc(bk.group)
+      .. "</" .. (bk.cat ~= "" and "h3" or "h2") .. ">"
     out[#out + 1] = '<div class="package-grid">'
-    for _, p in ipairs(list) do out[#out + 1] = package_card(p) end
+    for _, p in ipairs(bk.list) do out[#out + 1] = package_card(p) end
     out[#out + 1] = "</div></section>"
   end
-  for _, g in ipairs(order) do section(g, buckets[g]) end
-  section(nil, loose)
+  if #loose > 0 then
+    out[#out + 1] = '<section class="package-group"><div class="package-grid">'
+    for _, p in ipairs(loose) do out[#out + 1] = package_card(p) end
+    out[#out + 1] = "</div></section>"
+  end
   return pandoc.RawBlock("html", table.concat(out, "\n"))
 end
 
