@@ -11,10 +11,10 @@ hero_button_1: See the gallery
 hero_button_2: Plan an event
 welcome_title: Wedding planning in Ithaca and the Finger Lakes
 welcome_text: >-
-  At Moss & Mist Events we are inspired by nature and whimsy. Whether you need
-  a full wedding planner or a day-of coordinator, we work with couples in
-  Ithaca, NY and throughout the Finger Lakes region. From DIY to full-service
-  events, let's make your vision come to life.
+  At Moss & Mist Events we are inspired by nature and whimsy. Whether you need a
+  full event planner or a day-of coordinator, we work with clients in Ithaca and
+  the greater Finger Lakes region. From DIY to full-service events, let's make
+  your vision come to life.
 pillars:
   - title: Planning
     text: >-
