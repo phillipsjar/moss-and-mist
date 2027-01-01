@@ -27,6 +27,15 @@ You can do everything below in a web browser. You do not need to install anythin
 
 Every word on these pages has its own box in the left menu: **Home page**, **Contact page**, **Thank-you page** and **Gallery page**. This includes the big title, the button labels, and the labels on the contact form. Change the words, then click **Save**. The only words you can't change here are the menu at the top and the footer, since they are on every page. Ask Jack for those.
 
+## Change what Google shows for a page
+
+Home, About, Pricing, Contact and Gallery each have two boxes for this:
+
+1. **Title shown in Google results** is the blue link people click. Keep it under about 60 characters, and keep "Ithaca" or "Finger Lakes" in it. "Moss & Mist" is added to the end for you.
+2. **Short description shown in Google results** is the grey text under the link. One or two sentences is plenty. On the Gallery page this text also shows under the heading.
+
+Click **Save**. Google can take days or weeks to show the new words, and it sometimes picks its own.
+
 ## Add or change the photo on the About page
 
 1. Click **About page**.

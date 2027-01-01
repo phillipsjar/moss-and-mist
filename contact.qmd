@@ -1,5 +1,9 @@
 ---
 title: Contact
+pagetitle: Contact an Ithaca Wedding Planner
+description-meta: >-
+  Ask about wedding planning or day-of coordination in Ithaca, NY and the
+  Finger Lakes region, and set up a free consultation.
 intro: >-
   All questions and booking inquiries are welcome. Please send me a message with
   the form below or contact me through my email. I can't wait to hear about your

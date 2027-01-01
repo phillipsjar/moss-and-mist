@@ -13,6 +13,6 @@ photos:
   - /photos/jaceremony-large.jpeg
   - /photos/jatableheic-large.jpeg
 ---
-Venue: [Robert H. Treman State Park](https://parks.ny.gov/visit/state-parks/robert-h-treman-state-park)
+Venue: [Robert H. Treman State Park](https://parks.ny.gov/visit/state-parks/robert-h-treman-state-park), Ithaca, NY
 
 Planner: [KM Lyon Events](https://kmlyonevents.com/)

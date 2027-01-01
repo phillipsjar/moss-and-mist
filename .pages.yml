@@ -35,6 +35,8 @@ content:
     format: yaml-frontmatter
     fields:
       - { name: title, type: string }
+      - { name: pagetitle, label: Title shown in Google results, type: string }
+      - { name: description-meta, label: Short description shown in Google results, type: text }
       - { name: photo, label: Photo (optional), type: image }
       - { name: photo_alt, label: Describe the photo in a few words (for people who cannot see it), type: string }
       - { name: body, label: Text, type: rich-text }
@@ -46,6 +48,8 @@ content:
     format: yaml-frontmatter
     fields:
       - { name: title, type: string }
+      - { name: pagetitle, label: Title shown in Google results, type: string }
+      - { name: description-meta, label: Short description shown in Google results, type: text }
       - name: packages
         label: Packages
         type: object
@@ -84,8 +88,8 @@ content:
     path: index.qmd
     format: yaml-frontmatter
     fields:
-      - { name: pagetitle, type: string, hidden: true }
-      - { name: description, type: string, hidden: true }
+      - { name: pagetitle, label: Title shown in Google results, type: string }
+      - { name: description, label: Short description shown in Google results, type: text }
       - { name: page-layout, type: string, hidden: true }
       - { name: hero_title, label: Big title at the top, type: string }
       - { name: hero_subtitle, label: Small word under the big title, type: string }
@@ -113,6 +117,8 @@ content:
     format: yaml-frontmatter
     fields:
       - { name: title, label: Page title, type: string }
+      - { name: pagetitle, label: Title shown in Google results, type: string }
+      - { name: description-meta, label: Short description shown in Google results, type: text }
       - { name: intro, label: Text at the top, type: text }
       - { name: email_line, label: Words before your email address, type: string }
       - { name: name_label, label: Form - name box, type: string }
@@ -141,5 +147,6 @@ content:
     format: yaml-frontmatter
     fields:
       - { name: title, label: Page title, type: string }
-      - { name: description, type: string, hidden: true }
+      - { name: pagetitle, label: Title shown in Google results, type: string }
+      - { name: description, label: Short description shown in Google results, type: text }
       - { name: body, label: Intro text (optional), type: rich-text }

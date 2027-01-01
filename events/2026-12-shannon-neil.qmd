@@ -14,6 +14,6 @@ photos:
   - /photos/roundtable-large.jpeg
   - /photos/dessert-large.jpeg
 ---
-Venue: [The Seneca Ridge](https://www.senecaridgeevents.com/)
+Venue: [The Seneca Ridge](https://www.senecaridgeevents.com/), Geneva, NY (Finger Lakes)
 
 Planner: [KM Lyon Events](https://kmlyonevents.com/)

@@ -1,4 +1,5 @@
 ---
 title: Gallery
-description: A look at past events.
+pagetitle: Ithaca & Finger Lakes Wedding Gallery
+description: Photos from weddings in Ithaca, the Finger Lakes and beyond.
 ---

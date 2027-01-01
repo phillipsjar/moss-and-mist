@@ -99,6 +99,24 @@ local function about(meta)
 end
 
 
+-- Reads the few settings the pages need from _variables.yml.
+local function read_vars()
+  local v = {}
+  local fh = io.open("_variables.yml", "r")
+  if not fh and quarto and quarto.project and quarto.project.directory then
+    fh = io.open(quarto.project.directory .. "/_variables.yml", "r")
+  end
+  if fh then
+    for line in fh:lines() do
+      local k, val = line:match('^([%w_]+):%s*"([^"]*)"')
+      if not k then k, val = line:match('^([%w_]+):%s*([^%s#]+)') end
+      if k then v[k] = val end
+    end
+    fh:close()
+  end
+  return v
+end
+
 -- The home page is built from form fields, so Emily never sees layout code.
 local function home(meta)
   local function f(k) return meta[k] and str(meta[k]) or "" end
@@ -145,27 +163,24 @@ local function home(meta)
 
   raw('<div class="home-section"><h2>' .. esc(f("cta_title")) .. "</h2>"
     .. '<p><a class="btn" href="contact.html">' .. esc(t("cta_button", "Get in touch")) .. "</a></p></div>")
+  -- Tells search engines what the business is and where it works.
+  local v = read_vars()
+  local url = v.site_url or ""
+  raw('<script type="application/ld+json">' .. quarto.json.encode({
+    ["@context"] = "https://schema.org",
+    ["@type"] = "ProfessionalService",
+    name = "Moss & Mist Events",
+    description = f("description"),
+    url = url,
+    email = v.contact_email,
+    image = url .. "photos/tentnight-large-1.jpeg",
+    areaServed = {
+      {["@type"] = "City", name = "Ithaca, NY"},
+      {["@type"] = "Place", name = "Finger Lakes region, New York"}}
+  }) .. "</script>")
   return pandoc.Blocks(blocks)
 end
 
-
--- Reads the few settings the contact form needs from _variables.yml.
-local function read_vars()
-  local v = {}
-  local fh = io.open("_variables.yml", "r")
-  if not fh and quarto and quarto.project and quarto.project.directory then
-    fh = io.open(quarto.project.directory .. "/_variables.yml", "r")
-  end
-  if fh then
-    for line in fh:lines() do
-      local k, val = line:match('^([%w_]+):%s*"([^"]*)"')
-      if not k then k, val = line:match('^([%w_]+):%s*([^%s#]+)') end
-      if k then v[k] = val end
-    end
-    fh:close()
-  end
-  return v
-end
 
 local function contact(meta)
   local v = read_vars()
@@ -200,6 +215,7 @@ local function contact(meta)
 end
 
 local function thanks(meta)
+  quarto.doc.include_text("in-header", '<meta name="robots" content="noindex">')
   local msg = str(meta.thanks_message)
   local btn = (meta.thanks_button and str(meta.thanks_button) ~= "") and str(meta.thanks_button) or "Back to the home page"
   return pandoc.RawBlock("html", "<p>" .. nl2br(msg) .. '</p><p><a class="btn" href="index.html">' .. esc(btn) .. "</a></p>")

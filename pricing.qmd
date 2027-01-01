@@ -1,5 +1,9 @@
 ---
 title: Pricing Packages
+pagetitle: Wedding Planning & Coordination Packages, Ithaca NY
+description-meta: >-
+  Prices for day-of coordination, partial planning and full wedding planning in
+  Ithaca, NY and the Finger Lakes, from $1,500. Free consultation.
 packages:
   - name: Aspen Package
     category: Wedding Packages
