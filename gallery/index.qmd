@@ -1,5 +1,5 @@
 ---
 title: Gallery
 pagetitle: Ithaca & Finger Lakes Wedding Gallery
-description: Photos from weddings in Ithaca, the Finger Lakes and beyond.
+description: A look at past events in the Finger Lakes region and beyond.
 ---
